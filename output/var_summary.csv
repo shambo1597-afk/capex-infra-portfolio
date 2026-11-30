@@ -1,13 +1,13 @@
 measure,stocks_inr,stocks_pct,with_puts_inr,with_puts_pct
-As of,2026-11-27,,,
+As of,2026-11-30,,,
 Horizon,2026-10-29 (1 sessions),,,
-"Parametric VaR 95%, 1 day",267027.0,3.01,265713.0,2.99
-"Parametric VaR 95%, to the horizon (1 sessions)",267027.0,3.01,265713.0,2.99
-"Historical VaR 95%, 1 day",232660.0,2.62,230384.0,2.59
-"Historical CVaR (expected shortfall) 95%, 1 day",321330.0,3.62,319573.0,3.6
-"Parametric VaR 99%, 1 day",377644.0,4.25,375784.0,4.23
-"Parametric VaR 99%, to the horizon (1 sessions)",377644.0,4.25,375784.0,4.23
-"Historical VaR 99%, 1 day",370553.0,4.17,367902.0,4.14
-"Historical CVaR (expected shortfall) 99%, 1 day",429239.0,4.83,427878.0,4.82
-"Diversification benefit (sum of standalone 95% VaRs minus portfolio VaR), 1 day",177673.0,2.0,181910.0,2.05
-Stocks valued (Rs),8883323.0,100.0,8883323.0,100.0
+"Parametric VaR 95%, 1 day",272327.0,3.01,271335.0,3.0
+"Parametric VaR 95%, to the horizon (1 sessions)",272327.0,3.01,271335.0,3.0
+"Historical VaR 95%, 1 day",237113.0,2.62,235425.0,2.61
+"Historical CVaR (expected shortfall) 95%, 1 day",327555.0,3.62,326252.0,3.61
+"Parametric VaR 99%, 1 day",385139.0,4.26,383736.0,4.25
+"Parametric VaR 99%, to the horizon (1 sessions)",385139.0,4.26,383736.0,4.25
+"Historical VaR 99%, 1 day",379603.0,4.2,377637.0,4.18
+"Historical CVaR (expected shortfall) 99%, 1 day",438646.0,4.85,437637.0,4.84
+"Diversification benefit (sum of standalone 95% VaRs minus portfolio VaR), 1 day",180726.0,2.0,183909.0,2.04
+Stocks valued (Rs),9036504.0,100.0,9036504.0,100.0

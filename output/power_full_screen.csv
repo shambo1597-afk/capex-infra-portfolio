@@ -1,23 +1,23 @@
 symbol,company_name,index,price_sessions,current_price,passed_technical_screen,technical_fail_reason,rs_score,adx,plus_di,minus_di,trend_direction,rsi,fundamentals_as_of,fundamentals_status,pledged_as_of,market_cap,pass_market_cap,roce,pass_roce,interest_coverage,pass_interest_coverage,operating_cash_flow,pass_operating_cash_flow,pledged_pct,pass_pledged_pct,passed_fundamental_screen,failed_criteria,passes_both_screens
-ACMESOLAR,ACME Solar Hold.,Screener: Power Generation,247,426.35,True,,5.34,9.61,25.26,18.46,Bullish (Uptrend),57.34,2026-09-26,OK,Screener 2026-09-26,31307.46,True,8.91,True,1.66,True,1248.59,True,0.0,True,True,,True
-ADANIENSOL,Adani Energy Sol,Screener: Power Distribution,247,1337.0,False,RS <= +2 pp; trend Bearish,-17.58,25.72,21.37,24.97,Bearish (Downtrend),40.22,,,,,,,,,,,,,,,,False
-ADANIGREEN,Adani Green,Screener: Power Generation,247,1327.6,False,RS <= +2 pp; trend Bearish,-1.61,21.2,19.39,22.26,Bearish (Downtrend),44.4,,,,,,,,,,,,,,,,False
-ADANIPOWER,Adani Power,Screener: Integrated Power Utilities,247,205.25,False,RS <= +2 pp,-1.95,19.49,24.66,14.81,Bullish (Uptrend),53.22,,,,,,,,,,,,,,,,False
-CESC,CESC,Screener: Integrated Power Utilities,247,127.39,False,RS <= +2 pp; trend Bearish,-18.71,16.8,19.29,19.45,Bearish (Downtrend),46.68,,,,,,,,,,,,,,,,False
-CLEANMAX,Clean Max Enviro,Screener: Power Generation,182,1251.4,False,RS <= +2 pp; trend Bearish,0.0,27.55,13.36,27.85,Bearish (Downtrend),47.79,,,,,,,,,,,,,,,,False
-GMRP&UI,GMR Urban,Screener: Power Generation,247,88.17,False,RS <= +2 pp; trend Bearish,-9.69,23.8,10.31,25.13,Bearish (Downtrend),36.63,,,,,,,,,,,,,,,,False
-JPPOWER,JP Power Ven.,Screener: Power Generation,247,13.14,False,RS <= +2 pp; trend Bearish,-24.0,20.59,17.15,26.78,Bearish (Downtrend),38.56,,,,,,,,,,,,,,,,False
-JSWENERGY,JSW Energy,Screener: Power Generation,247,485.0,False,RS <= +2 pp; trend Bearish,-12.99,18.76,18.34,22.1,Bearish (Downtrend),39.63,,,,,,,,,,,,,,,,False
-JNPR,Juniper Green,Screener: Power Generation,77,236.25,False,RS <= +2 pp; trend Bearish,-10.2,21.3,17.58,24.18,Bearish (Downtrend),36.95,,,,,,,,,,,,,,,,False
-KPIGREEN,KPI Green Energy,Screener: Power Generation,247,316.15,False,RS <= +2 pp,-2.4,18.53,25.46,21.57,Bullish (Uptrend),51.3,,,,,,,,,,,,,,,,False
-NAVA,Nava,Screener: Power Generation,247,538.6,False,RS <= +2 pp,-6.43,20.63,28.23,18.93,Bullish (Uptrend),49.25,,,,,,,,,,,,,,,,False
-NHPC,NHPC Ltd,Screener: Power Generation,247,75.65,False,RS <= +2 pp; trend Bearish,-2.7,14.81,21.44,22.17,Bearish (Downtrend),48.92,,,,,,,,,,,,,,,,False
-NLCINDIA,NLC India,Screener: Power Generation,247,236.51,False,RS <= +2 pp,-14.25,17.79,26.18,20.94,Bullish (Uptrend),49.17,,,,,,,,,,,,,,,,False
-NTPC,NTPC,Screener: Power Generation,247,319.75,False,RS <= +2 pp,-7.34,15.48,21.58,19.82,Bullish (Uptrend),50.82,,,,,,,,,,,,,,,,False
-NTPCGREEN,NTPC Green Ene.,Screener: Power Generation,247,82.23,False,RS <= +2 pp; trend Bearish,-11.71,23.63,17.79,20.48,Bearish (Downtrend),41.93,,,,,,,,,,,,,,,,False
-POWERGRID,Power Grid Corpn,Screener: Power - Transmission,247,268.2,False,RS <= +2 pp,-2.46,16.6,27.45,18.4,Bullish (Uptrend),58.83,,,,,,,,,,,,,,,,False
-RPOWER,Reliance Power,Screener: Power Generation,247,17.11,False,RS <= +2 pp; trend Bearish,-26.06,18.07,16.67,27.55,Bearish (Downtrend),36.19,,,,,,,,,,,,,,,,False
-SJVN,SJVN,Screener: Power Generation,247,55.05,False,RS <= +2 pp,-17.84,21.57,22.94,18.72,Bullish (Uptrend),46.56,,,,,,,,,,,,,,,,False
-TATAPOWER,Tata Power Co.,Screener: Integrated Power Utilities,247,320.05,False,RS <= +2 pp; trend Bearish,-15.07,22.21,12.51,32.27,Bearish (Downtrend),29.33,,,,,,,,,,,,,,,,False
-TORNTPOWER,Torrent Power,Screener: Integrated Power Utilities,247,1152.2,False,RS <= +2 pp; trend Bearish,-8.8,17.06,12.4,22.58,Bearish (Downtrend),36.46,,,,,,,,,,,,,,,,False
-VEDPOWER,Vedanta Power,Screener: Power Generation,114,34.05,False,RS <= +2 pp,-9.23,28.47,25.69,17.11,Bullish (Uptrend),51.43,,,,,,,,,,,,,,,,False
+ACMESOLAR,ACME Solar Hold.,Screener: Power Generation,246,433.8,True,,6.03,10.26,25.54,17.48,Bullish (Uptrend),60.43,2026-09-26,OK,Screener 2026-09-26,31307.46,True,8.91,True,1.66,True,1248.59,True,0.0,True,True,,True
+ADANIENSOL,Adani Energy Sol,Screener: Power Distribution,246,1328.9,False,RS <= +2 pp; trend Bearish,-18.91,24.47,19.62,23.16,Bearish (Downtrend),39.33,,,,,,,,,,,,,,,,False
+ADANIGREEN,Adani Green,Screener: Power Generation,246,1274.8,False,RS <= +2 pp; trend Bearish,-5.7,21.24,17.12,26.61,Bearish (Downtrend),38.05,,,,,,,,,,,,,,,,False
+ADANIPOWER,Adani Power,Screener: Integrated Power Utilities,246,201.2,False,RS <= +2 pp,-6.42,18.94,22.6,17.88,Bullish (Uptrend),47.91,,,,,,,,,,,,,,,,False
+CESC,CESC,Screener: Integrated Power Utilities,246,126.67,False,RS <= +2 pp; trend Bearish,-20.91,15.67,18.59,18.93,Bearish (Downtrend),45.16,,,,,,,,,,,,,,,,False
+CLEANMAX,Clean Max Enviro,Screener: Power Generation,183,1304.8,False,trend Bearish,6.84,26.25,20.8,25.08,Bearish (Downtrend),56.34,,,,,,,,,,,,,,,,False
+GMRP&UI,GMR Urban,Screener: Power Generation,246,87.86,False,RS <= +2 pp; trend Bearish,-11.1,24.59,11.39,23.58,Bearish (Downtrend),35.92,,,,,,,,,,,,,,,,False
+JPPOWER,JP Power Ven.,Screener: Power Generation,246,13.09,False,RS <= +2 pp; trend Bearish,-26.43,20.71,16.52,25.97,Bearish (Downtrend),37.84,,,,,,,,,,,,,,,,False
+JSWENERGY,JSW Energy,Screener: Power Generation,246,478.2,False,RS <= +2 pp; trend Bearish,-15.54,18.64,16.72,23.57,Bearish (Downtrend),36.49,,,,,,,,,,,,,,,,False
+JNPR,Juniper Green,Screener: Power Generation,78,239.06,False,RS <= +2 pp; trend Bearish,-14.14,20.91,17.04,23.44,Bearish (Downtrend),40.26,,,,,,,,,,,,,,,,False
+KPIGREEN,KPI Green Energy,Screener: Power Generation,246,305.8,False,RS <= +2 pp,-8.56,17.54,23.65,21.56,Bullish (Uptrend),46.95,,,,,,,,,,,,,,,,False
+NAVA,Nava,Screener: Power Generation,246,528.25,False,RS <= +2 pp,-10.52,19.71,26.05,22.32,Bullish (Uptrend),45.75,,,,,,,,,,,,,,,,False
+NHPC,NHPC Ltd,Screener: Power Generation,246,79.47,False,RS <= +2 pp,0.71,15.28,29.47,19.06,Bullish (Uptrend),61.19,,,,,,,,,,,,,,,,False
+NLCINDIA,NLC India,Screener: Power Generation,246,234.17,False,RS <= +2 pp,-17.24,17.31,24.67,19.73,Bullish (Uptrend),47.51,,,,,,,,,,,,,,,,False
+NTPC,NTPC,Screener: Power Generation,246,335.35,False,RS <= +2 pp,-3.3,16.16,27.67,16.61,Bullish (Uptrend),64.5,,,,,,,,,,,,,,,,False
+NTPCGREEN,NTPC Green Ene.,Screener: Power Generation,246,82.08,False,RS <= +2 pp; trend Bearish,-13.59,22.73,17.06,21.28,Bearish (Downtrend),41.33,,,,,,,,,,,,,,,,False
+POWERGRID,Power Grid Corpn,Screener: Power - Transmission,246,279.75,False,RS <= +2 pp,1.96,17.9,33.0,15.92,Bullish (Uptrend),68.38,,,,,,,,,,,,,,,,False
+RPOWER,Reliance Power,Screener: Power Generation,246,17.06,False,RS <= +2 pp; trend Bearish,-28.37,18.61,16.09,27.17,Bearish (Downtrend),35.73,,,,,,,,,,,,,,,,False
+SJVN,SJVN,Screener: Power Generation,246,54.37,False,RS <= +2 pp,-20.96,20.23,21.57,20.43,Bullish (Uptrend),44.0,,,,,,,,,,,,,,,,False
+TATAPOWER,Tata Power Co.,Screener: Integrated Power Utilities,246,323.05,False,RS <= +2 pp; trend Bearish,-14.78,23.78,11.98,30.9,Bearish (Downtrend),32.95,,,,,,,,,,,,,,,,False
+TORNTPOWER,Torrent Power,Screener: Integrated Power Utilities,246,1172.1,False,RS <= +2 pp; trend Bearish,-10.38,16.97,15.53,21.35,Bearish (Downtrend),42.08,,,,,,,,,,,,,,,,False
+VEDPOWER,Vedanta Power,Screener: Power Generation,115,33.95,False,RS <= +2 pp,-12.97,27.28,24.35,19.18,Bullish (Uptrend),50.79,,,,,,,,,,,,,,,,False
