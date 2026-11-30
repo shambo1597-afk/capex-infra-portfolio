@@ -1,8 +1,8 @@
 {
   "as_of": "2026-11-30",
-  "started": "2026-11-30T19:22:41+05:30",
+  "started": "2026-11-30T23:47:03+05:30",
   "status": "ok",
-  "pid": 171,
+  "pid": 176,
   "total_steps": 15,
   "step_names": [
     "Nifty 500 TRI (niftyindices.com)",
@@ -22,16 +22,16 @@
     "P&L attribution vs the Nifty 500"
   ],
   "expected_seconds": {
-    "Nifty 500 TRI (niftyindices.com)": 19,
-    "Prices, technicals and risk summary": 102,
-    "Technical-first sector screens": 6,
-    "Review tables and selection ranking": 23,
-    "Locked-portfolio run-up check": 15,
-    "Candidate sweep": 90,
+    "Nifty 500 TRI (niftyindices.com)": 15,
+    "Prices, technicals and risk summary": 88,
+    "Technical-first sector screens": 5,
+    "Review tables and selection ranking": 20,
+    "Locked-portfolio run-up check": 18,
+    "Candidate sweep": 105,
     "Regression and hedge plan": 13,
-    "Capex-cycle exposure": 14,
-    "Live P&L of the Rs 1 crore": 8,
-    "Performance and CML": 131,
+    "Capex-cycle exposure": 13,
+    "Live P&L of the Rs 1 crore": 7,
+    "Performance and CML": 105,
     "VaR and marginal VaR": 1,
     "Portfolio delta and the puts' Greeks": 1,
     "Hedging strategies to the horizon": 1,
@@ -42,37 +42,37 @@
     {
       "name": "Nifty 500 TRI (niftyindices.com)",
       "returncode": 0,
-      "seconds": 15
+      "seconds": 1
     },
     {
       "name": "Prices, technicals and risk summary",
       "returncode": 0,
-      "seconds": 88
+      "seconds": 8
     },
     {
       "name": "Technical-first sector screens",
       "returncode": 0,
-      "seconds": 5
+      "seconds": 7
     },
     {
       "name": "Review tables and selection ranking",
       "returncode": 0,
-      "seconds": 20
+      "seconds": 21
     },
     {
       "name": "Locked-portfolio run-up check",
       "returncode": 0,
-      "seconds": 18
+      "seconds": 3
     },
     {
       "name": "Candidate sweep",
       "returncode": 0,
-      "seconds": 105
+      "seconds": 5
     },
     {
       "name": "Regression and hedge plan",
       "returncode": 0,
-      "seconds": 13
+      "seconds": 8
     },
     {
       "name": "Capex-cycle exposure",
@@ -82,12 +82,12 @@
     {
       "name": "Live P&L of the Rs 1 crore",
       "returncode": 0,
-      "seconds": 7
+      "seconds": 8
     },
     {
       "name": "Performance and CML",
       "returncode": 0,
-      "seconds": 105
+      "seconds": 132
     },
     {
       "name": "VaR and marginal VaR",
@@ -115,9 +115,9 @@
       "seconds": 1
     }
   ],
-  "heartbeat": "2026-11-30T19:29:14+05:30",
+  "heartbeat": "2026-11-30T23:50:34+05:30",
   "current_step": 15,
   "current_step_name": "P&L attribution vs the Nifty 500",
-  "current_step_started": "2026-11-30T19:29:13+05:30",
-  "finished": "2026-11-30T19:29:14+05:30"
+  "current_step_started": "2026-11-30T23:50:33+05:30",
+  "finished": "2026-11-30T23:50:34+05:30"
 }

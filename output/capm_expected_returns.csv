@@ -1,5 +1,4 @@
 symbol,beta,risk_free_pct,market_risk_premium_pct,capm_expected_return_pct,capm_3m_return_pct,source
-WELCORP,1.068,5.88,7.08,13.45,3.2,"Damodaran, country risk premiums, India total ERP, updated 5-Jan-2026"
 RPEL,1.57,5.88,7.08,17.0,4.0,"Damodaran, country risk premiums, India total ERP, updated 5-Jan-2026"
 SBCL,1.364,5.88,7.08,15.54,3.68,"Damodaran, country risk premiums, India total ERP, updated 5-Jan-2026"
 AEROFLEX,1.73,5.88,7.08,18.13,4.25,"Damodaran, country risk premiums, India total ERP, updated 5-Jan-2026"
@@ -7,4 +6,4 @@ RAMRAT,1.131,5.88,7.08,13.89,3.31,"Damodaran, country risk premiums, India total
 ACMESOLAR,0.44,5.88,7.08,9.0,2.18,"Damodaran, country risk premiums, India total ERP, updated 5-Jan-2026"
 ACE,1.142,5.88,7.08,13.97,3.32,"Damodaran, country risk premiums, India total ERP, updated 5-Jan-2026"
 GOODLUCK,1.277,5.88,7.08,14.93,3.54,"Damodaran, country risk premiums, India total ERP, updated 5-Jan-2026"
-PORTFOLIO,1.163,5.88,7.08,14.12,3.36,"Damodaran, country risk premiums, India total ERP, updated 5-Jan-2026"
+PORTFOLIO,1.215,5.88,7.08,14.49,3.44,"Damodaran, country risk premiums, India total ERP, updated 5-Jan-2026"

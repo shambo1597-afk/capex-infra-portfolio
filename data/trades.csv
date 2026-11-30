@@ -16,3 +16,7 @@ date,instrument,action,quantity,price,note
 2026-10-27,NIFTY 2026-11-03 22100 PE,SELL,520,47.05,"bear put spread to 29-Oct (hedge_strategies.py call), short leg, 26-Oct NSE settlement"
 2026-11-09,TDPOWERSYS,SELL,1516,571.65,stop-loss exit (stop 620.21)
 2026-11-09,ACE,BUY,742,1166.65,replaces TDPOWERSYS (reserve rank #12)
+2026-11-25,WELCORP,SELL,488,2117.5,stop-loss exit (stop 2148.31)
+2026-11-25,ACE,BUY,334,1190.35,top-up with WELCORP's proceeds (no reserve stock qualified)
+2026-11-25,RPEL,BUY,29,1906.2,top-up with WELCORP's proceeds (no reserve stock qualified)
+2026-11-25,SBCL,BUY,262,936.6,top-up with WELCORP's proceeds (no reserve stock qualified)
