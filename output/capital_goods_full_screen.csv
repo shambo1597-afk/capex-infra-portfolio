@@ -1,121 +1,121 @@
 symbol,company_name,index,price_sessions,current_price,passed_technical_screen,technical_fail_reason,rs_score,adx,plus_di,minus_di,trend_direction,rsi,fundamentals_as_of,fundamentals_status,pledged_as_of,market_cap,pass_market_cap,roce,pass_roce,opm,pass_opm,operating_cash_flow,pass_operating_cash_flow,debt_to_equity,pass_debt_to_equity,pledged_pct,pass_pledged_pct,passed_fundamental_screen,failed_criteria,passes_both_screens
-ABB,A B B,Screener: Heavy Electrical Equipment,247,7340.0,False,RS <= +2 pp,-5.27,15.4,26.01,13.7,Bullish (Uptrend),64.57,,,,,,,,,,,,,,,,,,False
-ACE,Action Const.Eq.,Screener: Construction Vehicles,247,1356.8,True,,16.17,38.17,39.47,8.26,Bullish (Uptrend),78.83,2026-09-26,OK,Screener 2026-09-26,14606.74,True,31.63,True,15.5,True,417.25,True,0.0,True,0.0,True,True,,True
-AEROFLEX,Aeroflex,Screener: Iron & Steel Products,247,490.85,False,RS <= +2 pp; trend Bearish,-9.25,7.91,23.92,24.0,Bearish (Downtrend),48.43,,,,,,,,,,,,,,,,,,False
-AIAENG,AIA Engineering,Screener: Castings & Forgings,247,3249.8,False,RS <= +2 pp; trend Bearish,-26.48,34.28,14.03,24.24,Bearish (Downtrend),36.45,,,,,,,,,,,,,,,,,,False
-AJAXENGG,Ajax Engineering,Screener: Construction Vehicles,247,602.45,False,RS <= +2 pp,0.77,27.37,22.55,13.34,Bullish (Uptrend),57.11,,,,,,,,,,,,,,,,,,False
-APARINDS,Apar Inds.,Screener: Other Electrical Equipment,247,14570.0,False,RS <= +2 pp; trend Bearish,-21.87,32.26,13.31,23.63,Bearish (Downtrend),45.84,,,,,,,,,,,,,,,,,,False
-APLAPOLLO,APL Apollo Tubes,Screener: Iron & Steel Products,247,1587.4,False,RS <= +2 pp; trend Bearish,-30.72,31.99,15.38,49.33,Bearish (Downtrend),26.84,,,,,,,,,,,,,,,,,,False
-ASTRAL,Astral,Screener: Plastic Products - Industrial,247,1257.7,False,RS <= +2 pp; trend Bearish,-21.02,24.91,18.68,26.37,Bearish (Downtrend),41.58,,,,,,,,,,,,,,,,,,False
-ATLANTAELE,Atlanta Electric,Screener: Heavy Electrical Equipment,247,1451.6,False,RS <= +2 pp; trend Bearish,-16.6,21.25,18.54,24.32,Bearish (Downtrend),42.22,,,,,,,,,,,,,,,,,,False
-AZAD,Azad Engineering,Screener: Heavy Electrical Equipment,247,2562.2,False,RS <= +2 pp,-11.84,23.56,23.53,22.51,Bullish (Uptrend),55.35,,,,,,,,,,,,,,,,,,False
-BHEL,B H E L,Screener: Heavy Electrical Equipment,247,446.35,False,RS <= +2 pp,-0.41,10.41,27.31,20.16,Bullish (Uptrend),60.97,,,,,,,,,,,,,,,,,,False
-BALUFORGE,Balu Forge,Screener: Castings & Forgings,247,525.85,False,RS <= +2 pp,-20.18,14.91,23.53,22.17,Bullish (Uptrend),55.08,,,,,,,,,,,,,,,,,,False
-BANSALWIRE,Bansal Wire Inds,Screener: Iron & Steel Products,247,53.51,False,RS <= +2 pp,-18.85,12.2,19.69,19.08,Bullish (Uptrend),33.44,,,,,,,,,,,,,,,,,,False
-BEML,BEML Ltd,Screener: Construction Vehicles,247,2388.4,True,,21.09,30.21,39.46,9.32,Bullish (Uptrend),72.53,2026-09-26,OK,Screener 2026-09-26,16961.8,True,7.66,False,7.72,False,118.23,True,0.11,True,0.0,True,False,ROCE > 8%; OPM > 8%,False
-CARBORUNIV,Carborundum Uni.,Screener: Abrasives & Bearings,247,1063.5,False,RS <= +2 pp,-6.86,15.42,33.75,19.73,Bullish (Uptrend),52.84,,,,,,,,,,,,,,,,,,False
-CGPOWER,CG Power & Ind,Screener: Heavy Electrical Equipment,247,817.8,False,RS <= +2 pp; trend Bearish,-12.19,25.64,21.81,24.53,Bearish (Downtrend),51.04,,,,,,,,,,,,,,,,,,False
-CUMMINSIND,Cummins India,"Screener: Compressors, Pumps & Diesel Engines",247,4284.0,False,RS <= +2 pp,-20.72,18.73,27.4,24.91,Bullish (Uptrend),48.77,,,,,,,,,,,,,,,,,,False
-DEEDEV,DEE Development,Screener: Industrial Products,247,481.45,False,RS <= +2 pp; trend Bearish,-27.54,25.85,16.34,29.73,Bearish (Downtrend),41.71,,,,,,,,,,,,,,,,,,False
-DIACABS,Diamond Power,Screener: Other Electrical Equipment,247,345.1,False,RS <= +2 pp; trend Bearish,-1.35,12.07,18.6,23.01,Bearish (Downtrend),42.44,,,,,,,,,,,,,,,,,,False
-ELECON,Elecon Engg.Co,Screener: Heavy Electrical Equipment,247,455.1,True,,4.26,9.75,23.75,17.18,Bullish (Uptrend),55.71,2026-09-26,OK,Screener 2026-09-26,10283.13,True,20.86,True,20.95,True,314.22,True,0.12,True,0.0,True,True,,True
-ELGIEQUIP,Elgi Equipments,"Screener: Compressors, Pumps & Diesel Engines",247,559.3,False,RS <= +2 pp; trend Bearish,-9.93,17.68,18.09,20.42,Bearish (Downtrend),49.78,,,,,,,,,,,,,,,,,,False
-EMMVEE,Emmvee Photovol.,Screener: Other Electrical Equipment,247,273.45,False,RS <= +2 pp,-19.72,16.87,24.57,22.13,Bullish (Uptrend),54.85,,,,,,,,,,,,,,,,,,False
-ESABINDIA,Esab India,Screener: Other Industrial Products,247,5210.5,False,RS <= +2 pp; trend Bearish,-17.78,14.33,17.47,19.67,Bearish (Downtrend),46.67,,,,,,,,,,,,,,,,,,False
-FINCABLES,Finolex Cables,Screener: Cables - Electricals,247,1216.4,False,RS <= +2 pp; trend Bearish,-9.05,19.54,21.54,24.41,Bearish (Downtrend),50.1,,,,,,,,,,,,,,,,,,False
-FINPIPE,Finolex Inds.,Screener: Plastic Products - Industrial,247,144.22,False,RS <= +2 pp; trend Bearish,-13.43,13.23,15.85,18.4,Bearish (Downtrend),47.22,,,,,,,,,,,,,,,,,,False
-UTLSOLAR,Fujiyama Power,Screener: Other Electrical Equipment,247,311.65,False,RS <= +2 pp; trend Bearish,-32.97,27.77,21.54,33.06,Bearish (Downtrend),41.83,,,,,,,,,,,,,,,,,,False
-GVT&D,GE Vernova T&D,Screener: Heavy Electrical Equipment,247,4455.0,False,RS <= +2 pp,-2.19,11.87,28.04,21.15,Bullish (Uptrend),60.23,,,,,,,,,,,,,,,,,,False
-GENUSPOWER,Genus Power,Screener: Other Electrical Equipment,247,252.45,False,RS <= +2 pp; trend Bearish,-27.27,22.41,12.74,31.28,Bearish (Downtrend),32.98,,,,,,,,,,,,,,,,,,False
-GMMPFAUDLR,GMM Pfaudler,Screener: Industrial Products,247,1424.0,True,,35.64,17.51,34.97,13.81,Bullish (Uptrend),67.69,2026-09-26,OK,Screener 2026-09-26,6766.96,True,13.64,True,10.82,True,388.8,True,0.86,True,0.0,True,True,,True
-GOODLUCK,Goodluck India,Screener: Iron & Steel Products,247,521.85,False,trend Bearish,17.31,13.56,20.09,22.68,Bearish (Downtrend),45.38,,,,,,,,,,,,,,,,,,False
-GRAPHITE,Graphite India,Screener: Electrodes & Refractories,247,813.65,True,,15.86,11.73,26.11,18.26,Bullish (Uptrend),60.61,2026-09-26,OK,Screener 2026-09-26,16034.48,True,4.58,False,2.97,False,82.54,True,0.06,True,0.0,True,False,ROCE > 8%; OPM > 8%,False
-GREAVESCOT,Greaves Cotton,"Screener: Compressors, Pumps & Diesel Engines",247,355.7,True,,82.8,46.64,51.74,4.39,Bullish (Uptrend),89.47,2026-09-26,OK,Screener 2026-09-26,5469.23,True,10.11,True,6.51,False,32.58,True,0.28,True,0.0,True,False,OPM > 8%,False
-GRINDWELL,Grindwell Norton,Screener: Abrasives & Bearings,247,1779.0,False,RS <= +2 pp; trend Bearish,-15.37,18.68,15.29,20.44,Bearish (Downtrend),38.61,,,,,,,,,,,,,,,,,,False
-HBLENGINE,HBL Engineering,Screener: Other Industrial Products,247,752.8,False,trend Bearish,9.81,16.91,14.24,27.01,Bearish (Downtrend),43.55,,,,,,,,,,,,,,,,,,False
-POWERINDIA,Hitachi Energy,Screener: Heavy Electrical Equipment,247,33150.0,False,RS <= +2 pp,-5.42,17.99,36.11,17.63,Bullish (Uptrend),65.91,,,,,,,,,,,,,,,,,,False
-HONAUT,Honeywell Auto,Screener: Industrial Products,247,29640.0,False,RS <= +2 pp; trend Bearish,-22.72,29.47,16.24,23.34,Bearish (Downtrend),41.77,,,,,,,,,,,,,,,,,,False
-INGERRAND,Ingersoll-Rand,"Screener: Compressors, Pumps & Diesel Engines",247,3916.4,False,RS <= +2 pp,-18.3,12.28,22.98,19.36,Bullish (Uptrend),46.68,,,,,,,,,,,,,,,,,,False
-INOXINDIA,Inox India,Screener: Other Industrial Products,247,2288.4,False,RS <= +2 pp,1.81,19.76,30.79,11.75,Bullish (Uptrend),69.49,,,,,,,,,,,,,,,,,,False
-INOXWIND,Inox Wind,Screener: Heavy Electrical Equipment,247,53.98,False,RS <= +2 pp; trend Bearish,-28.29,34.62,12.72,35.05,Bearish (Downtrend),34.51,,,,,,,,,,,,,,,,,,False
-JINDALSAW,Jindal Saw,Screener: Iron & Steel Products,247,239.22,False,RS <= +2 pp; trend Bearish,-26.16,17.16,17.25,26.5,Bearish (Downtrend),39.78,,,,,,,,,,,,,,,,,,False
-JWL,Jupiter Wagons,Screener: Railway Wagons,247,213.74,False,RS <= +2 pp,-16.73,19.29,34.59,25.14,Bullish (Uptrend),53.29,,,,,,,,,,,,,,,,,,False
-JYOTICNC,Jyoti CNC Auto.,Screener: Industrial Products,247,1132.7,True,,6.73,21.83,29.14,13.66,Bullish (Uptrend),66.64,2026-09-26,OK,Screener 2026-09-26,24222.83,True,21.32,True,24.43,True,54.39,True,0.43,True,20.92,False,False,Pledged percentage < 15%,False
-KANOHAR,Kanohar Elect.,Screener: Heavy Electrical Equipment,51,1019.6,True,,28.06,24.67,21.26,14.82,Bullish (Uptrend),52.31,2026-09-26,OK,Screener 2026-09-26,6830.26,True,54.32,True,27.64,True,25.84,True,0.1,True,0.0,True,True,,True
-KARAMTARA,Karamtara Engg.,Screener: Heavy Electrical Equipment,50,376.7,False,RS <= +2 pp,-0.02,12.84,23.9,17.99,Bullish (Uptrend),55.8,,,,,,,,,,,,,,,,,,False
-KEI,KEI Industries,Screener: Cables - Electricals,247,3755.6,False,RS <= +2 pp; trend Bearish,-35.43,35.46,10.96,31.46,Bearish (Downtrend),39.51,,,,,,,,,,,,,,,,,,False
-KENNAMET,Kennametal India,Screener: Industrial Products,154,3501.1,False,RS <= +2 pp; trend Bearish,-25.72,17.27,20.13,29.24,Bearish (Downtrend),40.21,,,,,,,,,,,,,,,,,,False
-KIRLOSBROS,Kirl. Brothers,"Screener: Compressors, Pumps & Diesel Engines",247,1560.4,False,RS <= +2 pp,-21.11,11.45,20.11,16.6,Bullish (Uptrend),40.22,,,,,,,,,,,,,,,,,,False
-KIRLPNU,Kirl.Pneumatic,"Screener: Compressors, Pumps & Diesel Engines",247,639.4,False,RS <= +2 pp,-15.86,18.98,19.93,15.98,Bullish (Uptrend),54.55,,,,,,,,,,,,,,,,,,False
-KIRLOSENG,Kirloskar Oil,"Screener: Compressors, Pumps & Diesel Engines",247,1705.9,False,RS <= +2 pp,-22.04,17.51,20.67,20.05,Bullish (Uptrend),43.21,,,,,,,,,,,,,,,,,,False
-KRN,KRN Heat Exchan,Screener: Other Industrial Products,247,960.9,False,RS <= +2 pp; trend Bearish,-40.68,21.52,25.79,29.6,Bearish (Downtrend),39.06,,,,,,,,,,,,,,,,,,False
-KSB,KSB,"Screener: Compressors, Pumps & Diesel Engines",247,641.5,False,RS <= +2 pp; trend Bearish,-22.46,22.98,17.38,20.91,Bearish (Downtrend),37.76,,,,,,,,,,,,,,,,,,False
-KSHINTL,KSH Internationa,Screener: Cables - Electricals,231,1013.7,True,,2.07,17.11,20.97,15.77,Bullish (Uptrend),51.26,2026-09-26,OK,Screener 2026-09-26,7016.1,True,21.46,True,6.09,False,-64.97,False,0.4,True,0.0,True,False,OPM > 8%; Cash from operations last year > 0 (Rs Cr),False
-LLOYDSENGG,Lloyds Engineeri,Screener: Industrial Products,247,81.92,False,RS <= +2 pp; trend Bearish,-9.71,13.89,17.04,22.51,Bearish (Downtrend),44.12,,,,,,,,,,,,,,,,,,False
-LMW,LMW,Screener: Industrial Products,247,17076.0,False,RS <= +2 pp,-14.01,15.21,21.26,15.96,Bullish (Uptrend),50.35,,,,,,,,,,,,,,,,,,False
-LCL,Lohia Corp,Screener: Industrial Products,84,443.5,False,RS <= +2 pp; trend Bearish,-24.91,24.85,11.31,28.42,Bearish (Downtrend),29.38,,,,,,,,,,,,,,,,,,False
-MAHSEAMLES,Mah. Seamless,Screener: Iron & Steel Products,247,479.45,False,RS <= +2 pp; trend Bearish,-28.59,32.93,16.09,31.62,Bearish (Downtrend),33.76,,,,,,,,,,,,,,,,,,False
-MANINDS,Man Industries,Screener: Iron & Steel Products,247,716.25,False,RS <= +2 pp; trend Bearish,-9.94,17.73,16.2,27.15,Bearish (Downtrend),41.7,,,,,,,,,,,,,,,,,,False
-MTARTECH,MTAR Technologie,Screener: Other Electrical Equipment,247,7047.5,False,RS <= +2 pp,-3.75,25.21,37.64,21.59,Bullish (Uptrend),64.44,,,,,,,,,,,,,,,,,,False
-OMNI,Omnitech Engg.,Screener: Industrial Products,182,593.35,False,RS <= +2 pp; trend Bearish,-0.2,28.41,25.64,26.63,Bearish (Downtrend),52.88,,,,,,,,,,,,,,,,,,False
-POLYCAB,Polycab India,Screener: Cables - Electricals,247,7579.0,False,RS <= +2 pp; trend Bearish,-19.79,30.17,16.55,24.65,Bearish (Downtrend),45.11,,,,,,,,,,,,,,,,,,False
-POWERICA,Powerica Ltd,Screener: Heavy Electrical Equipment,164,485.7,False,RS <= +2 pp; trend Bearish,-9.68,28.24,12.62,25.29,Bearish (Downtrend),45.3,,,,,,,,,,,,,,,,,,False
-PRAJIND,Praj Industries,Screener: Industrial Products,247,247.08,False,RS <= +2 pp,-33.55,34.13,25.77,21.84,Bullish (Uptrend),46.57,,,,,,,,,,,,,,,,,,False
-PREMIERENE,Premier Energies,Screener: Other Electrical Equipment,247,831.0,False,RS <= +2 pp; trend Bearish,-20.17,21.76,16.0,21.45,Bearish (Downtrend),43.19,,,,,,,,,,,,,,,,,,False
-QPOWER,Quality Power El,Screener: Heavy Electrical Equipment,247,1626.8,True,,16.08,14.32,25.6,18.29,Bullish (Uptrend),62.16,2026-09-26,OK,Screener 2026-09-26,11754.47,True,31.53,True,18.59,True,80.28,True,0.07,True,0.0,True,True,,True
-RRKABEL,R R Kabel,Screener: Cables - Electricals,247,1755.4,False,RS <= +2 pp; trend Bearish,-41.24,41.69,12.81,31.91,Bearish (Downtrend),26.06,,,,,,,,,,,,,,,,,,False
-RPEL,Raghav Product.,Screener: Electrodes & Refractories,247,2001.0,True,,11.38,27.15,31.68,14.75,Bullish (Uptrend),64.16,2026-09-26,OK,Screener 2026-09-26,7804.44,True,30.3,True,29.76,True,37.0,True,0.02,True,0.0,True,True,,True
-RAMRAT,Ram Ratna Wires,Screener: Other Electrical Equipment,247,498.3,False,RS <= +2 pp; trend Bearish,-15.78,24.76,13.34,26.62,Bearish (Downtrend),35.04,,,,,,,,,,,,,,,,,,False
-RATNAMANI,Ratnamani Metals,Screener: Iron & Steel Products,247,2257.9,False,RS <= +2 pp; trend Bearish,-18.22,15.33,17.03,28.09,Bearish (Downtrend),35.05,,,,,,,,,,,,,,,,,,False
-RHIM,RHI Magnesita,Screener: Electrodes & Refractories,247,357.35,False,RS <= +2 pp,-6.76,15.27,23.29,20.15,Bullish (Uptrend),52.03,,,,,,,,,,,,,,,,,,False
-SAATVIKGL,Saatvik Green,Screener: Other Electrical Equipment,247,421.45,False,RS <= +2 pp,-4.89,27.35,32.96,9.23,Bullish (Uptrend),72.12,,,,,,,,,,,,,,,,,,False
-SCHNEIDER,Schneider Elect.,Screener: Heavy Electrical Equipment,247,1136.6,False,RS <= +2 pp,-9.1,29.53,27.89,19.43,Bullish (Uptrend),59.18,,,,,,,,,,,,,,,,,,False
-SHAKTIPUMP,Shakti Pumps,"Screener: Compressors, Pumps & Diesel Engines",247,362.6,False,RS <= +2 pp; trend Bearish,-30.37,27.62,24.79,28.05,Bearish (Downtrend),44.52,,,,,,,,,,,,,,,,,,False
-SHANTIGEAR,Shanthi Gears,Screener: Industrial Products,247,488.0,False,RS <= +2 pp; trend Bearish,-13.69,13.66,18.38,19.91,Bearish (Downtrend),42.3,,,,,,,,,,,,,,,,,,False
-SBCL,Shivalik Bimetal,Screener: Iron & Steel Products,247,1096.8,False,RS <= +2 pp,1.77,13.39,30.54,17.94,Bullish (Uptrend),62.85,,,,,,,,,,,,,,,,,,False
-SIEMENS,Siemens,Screener: Heavy Electrical Equipment,247,3708.6,False,RS <= +2 pp,-12.7,15.86,19.94,18.32,Bullish (Uptrend),58.73,,,,,,,,,,,,,,,,,,False
-ENRIN,Siemens Ener.Ind,Screener: Heavy Electrical Equipment,247,3291.9,False,RS <= +2 pp,-2.18,19.27,35.85,16.84,Bullish (Uptrend),64.0,,,,,,,,,,,,,,,,,,False
-SKFINDIA,SKF India,Screener: Abrasives & Bearings,247,1424.7,False,RS <= +2 pp; trend Bearish,-12.29,11.54,15.08,17.85,Bearish (Downtrend),44.2,,,,,,,,,,,,,,,,,,False
-SKFINDUS,SKF India Indus.,Screener: Abrasives & Bearings,243,2573.5,False,RS <= +2 pp,-14.27,15.12,21.73,16.22,Bullish (Uptrend),56.8,,,,,,,,,,,,,,,,,,False
-SKIPPER,Skipper,Screener: Heavy Electrical Equipment,247,503.8,False,RS <= +2 pp; trend Bearish,-12.99,12.98,20.48,21.24,Bearish (Downtrend),48.9,,,,,,,,,,,,,,,,,,False
-SETL,Standard Engineering Technology,Screener: Industrial Products,214,381.75,True,,6.78,16.03,33.21,21.51,Bullish (Uptrend),55.69,2026-09-26,OK,Screener 2026-09-26,8030.54,True,14.68,True,15.2,True,45.33,True,0.1,True,21.38,False,False,Pledged percentage < 15%,False
-SUPREMEIND,Supreme Inds.,Screener: Plastic Products - Industrial,247,3299.7,False,RS <= +2 pp,-11.22,19.92,27.11,22.8,Bullish (Uptrend),51.19,,,,,,,,,,,,,,,,,,False
-SUZLON,Suzlon Energy,Screener: Heavy Electrical Equipment,247,36.58,False,RS <= +2 pp; trend Bearish,-25.12,28.84,16.02,25.79,Bearish (Downtrend),43.32,,,,,,,,,,,,,,,,,,False
-TARIL,T R I L,Screener: Heavy Electrical Equipment,247,299.7,False,RS <= +2 pp,-4.73,13.81,22.71,20.9,Bullish (Uptrend),48.12,,,,,,,,,,,,,,,,,,False
-TDPOWERSYS,TD Power Systems,Screener: Heavy Electrical Equipment,247,677.3,False,RS <= +2 pp,-11.81,16.47,24.74,22.26,Bullish (Uptrend),54.12,,,,,,,,,,,,,,,,,,False
-TIIL,Technocraf.Inds.,Screener: Iron & Steel Products,247,2818.1,False,RS <= +2 pp,-18.59,23.13,18.66,11.91,Bullish (Uptrend),53.09,,,,,,,,,,,,,,,,,,False
-TEGA,Tega Inds.,Screener: Industrial Products,247,1618.2,False,RS <= +2 pp; trend Bearish,-3.46,19.73,18.15,20.29,Bearish (Downtrend),45.49,,,,,,,,,,,,,,,,,,False
-TEXRAIL,Texmaco Rail,Screener: Railway Wagons,247,126.22,True,,13.14,26.79,32.89,9.85,Bullish (Uptrend),67.33,2026-09-26,OK,Screener 2026-09-26,5113.07,True,11.15,True,8.91,True,362.67,True,0.38,True,0.0,True,True,,True
-THERMAX,Thermax,Screener: Heavy Electrical Equipment,247,2715.9,False,RS <= +2 pp; trend Bearish,-34.73,43.68,13.2,29.0,Bearish (Downtrend),36.32,,,,,,,,,,,,,,,,,,False
-TIMKEN,Timken India,Screener: Abrasives & Bearings,247,3108.7,False,RS <= +2 pp,-5.61,22.87,24.26,11.1,Bullish (Uptrend),56.98,,,,,,,,,,,,,,,,,,False
-TITAGARH,Titagarh Rail,Screener: Railway Wagons,247,759.5,False,RS <= +2 pp,-11.89,22.42,29.05,14.16,Bullish (Uptrend),59.7,,,,,,,,,,,,,,,,,,False
-TRANSRAILL,Transrail Light,Screener: Heavy Electrical Equipment,247,430.9,False,RS <= +2 pp; trend Bearish,-9.29,11.17,20.63,23.61,Bearish (Downtrend),46.21,,,,,,,,,,,,,,,,,,False
-TRITURBINE,Triveni Turbine,Screener: Heavy Electrical Equipment,247,462.85,False,RS <= +2 pp; trend Bearish,-23.94,35.7,15.9,27.58,Bearish (Downtrend),42.1,,,,,,,,,,,,,,,,,,False
-UNIVCABLES,Universal Cables,Screener: Cables - Electricals,247,1130.4,False,RS <= +2 pp; trend Bearish,-32.94,24.36,17.38,20.44,Bearish (Downtrend),41.87,,,,,,,,,,,,,,,,,,False
-USHAMART,Usha Martin,Screener: Iron & Steel Products,247,457.95,False,RS <= +2 pp; trend Bearish,-9.64,15.73,15.77,23.46,Bearish (Downtrend),44.57,,,,,,,,,,,,,,,,,,False
-VESUVIUS,Vesuvius India,Screener: Electrodes & Refractories,247,378.05,False,RS <= +2 pp,-13.77,18.91,26.55,13.13,Bullish (Uptrend),51.21,,,,,,,,,,,,,,,,,,False
-VIKRAMSOLR,Vikram Solar,Screener: Other Electrical Equipment,247,139.14,False,RS <= +2 pp; trend Bearish,-22.37,15.25,17.95,17.96,Bearish (Downtrend),49.35,,,,,,,,,,,,,,,,,,False
-VOLTAMP,Volt.Transform.,Screener: Heavy Electrical Equipment,247,9651.0,False,RS <= +2 pp; trend Bearish,-17.31,30.27,13.53,22.0,Bearish (Downtrend),44.61,,,,,,,,,,,,,,,,,,False
-WAAREEENER,Waaree Energies,Screener: Other Electrical Equipment,247,2390.0,False,RS <= +2 pp,-12.18,11.82,20.66,20.02,Bullish (Uptrend),47.04,,,,,,,,,,,,,,,,,,False
-WAAREERTL,Waaree Renewab.,Screener: Other Electrical Equipment,247,770.65,False,RS <= +2 pp,-15.19,22.31,36.83,19.97,Bullish (Uptrend),55.28,,,,,,,,,,,,,,,,,,False
-WELCORP,Welspun Corp,Screener: Iron & Steel Products,247,2361.8,False,RS <= +2 pp; trend Bearish,-5.09,21.3,17.64,20.03,Bearish (Downtrend),53.47,,,,,,,,,,,,,,,,,,False
-AFCONS,Afcons Infrastr.,Screener: Civil Construction,247,245.26,False,RS <= +2 pp,-17.22,21.63,40.62,12.78,Bullish (Uptrend),65.55,,,,,,,,,,,,,,,,,,False
-CEIGALL,Ceigall India,Screener: Civil Construction,247,368.9,False,trend Bearish,4.9,16.02,15.25,23.84,Bearish (Downtrend),39.13,,,,,,,,,,,,,,,,,,False
-CEMPRO,Cemindia Project,Screener: Civil Construction,247,1317.1,False,RS <= +2 pp,2.0,30.07,21.75,18.35,Bullish (Uptrend),49.28,,,,,,,,,,,,,,,,,,False
-DBL,Dilip Buildcon,Screener: Civil Construction,247,393.85,False,RS <= +2 pp,-6.63,10.61,22.93,18.74,Bullish (Uptrend),49.72,,,,,,,,,,,,,,,,,,False
-ENGINERSIN,Engineers India,Screener: Civil Construction,247,308.5,True,,21.65,23.04,27.49,16.46,Bullish (Uptrend),58.59,2026-09-26,OK,Screener 2026-09-26,17740.87,True,30.4,True,19.35,True,319.02,True,0.01,True,0.0,True,True,,True
-GRINFRA,G R Infraproject,Screener: Civil Construction,247,741.05,False,RS <= +2 pp; trend Bearish,-20.04,18.2,15.12,26.81,Bearish (Downtrend),38.01,,,,,,,,,,,,,,,,,,False
-HCC,Hind.Construct.,Screener: Civil Construction,247,16.31,False,RS <= +2 pp; trend Bearish,-38.29,31.97,16.69,31.38,Bearish (Downtrend),38.67,,,,,,,,,,,,,,,,,,False
-IRB,IRB Infra.Devl.,Screener: Civil Construction,247,17.22,False,RS <= +2 pp,-14.14,18.42,23.16,19.3,Bullish (Uptrend),46.48,,,,,,,,,,,,,,,,,,False
-IRCON,Ircon Intl.,Screener: Civil Construction,247,110.4,False,RS <= +2 pp,-13.54,18.83,23.42,15.03,Bullish (Uptrend),55.58,,,,,,,,,,,,,,,,,,False
-ISGEC,ISGEC Heavy,Screener: Civil Construction,247,1007.6,True,,25.85,33.3,19.51,11.79,Bullish (Uptrend),60.56,2026-09-26,OK,Screener 2026-09-26,6548.17,True,11.22,True,8.32,True,764.97,True,0.35,True,0.0,True,True,,True
-KPIL,Kalpataru Proj.,Screener: Civil Construction,247,1338.6,False,RS <= +2 pp,-7.03,7.99,18.84,17.05,Bullish (Uptrend),49.75,,,,,,,,,,,,,,,,,,False
-KEC,KEC International,Screener: Civil Construction,247,294.05,False,RS <= +2 pp; trend Bearish,-33.49,31.37,16.46,30.42,Bearish (Downtrend),32.15,,,,,,,,,,,,,,,,,,False
-LT,Larsen & Toubro,Screener: Civil Construction,247,4132.4,False,RS <= +2 pp,-0.65,44.12,23.91,9.71,Bullish (Uptrend),57.23,,,,,,,,,,,,,,,,,,False
-NBCC,NBCC,Screener: Civil Construction,247,76.27,False,RS <= +2 pp; trend Bearish,-17.18,18.93,18.99,21.93,Bearish (Downtrend),47.58,,,,,,,,,,,,,,,,,,False
-NCC,NCC,Screener: Civil Construction,247,129.8,False,RS <= +2 pp,-16.9,17.06,23.77,16.51,Bullish (Uptrend),52.01,,,,,,,,,,,,,,,,,,False
-POWERMECH,Power Mech Proj.,Screener: Civil Construction,247,2465.5,False,RS <= +2 pp,-6.48,15.13,24.35,16.81,Bullish (Uptrend),62.62,,,,,,,,,,,,,,,,,,False
-RVNL,Rail Vikas,Screener: Civil Construction,247,192.91,False,RS <= +2 pp,-13.96,12.47,22.12,21.63,Bullish (Uptrend),50.42,,,,,,,,,,,,,,,,,,False
-RITES,Rites,Screener: Civil Construction,247,186.92,False,RS <= +2 pp; trend Bearish,-17.2,11.3,14.94,20.46,Bearish (Downtrend),40.7,,,,,,,,,,,,,,,,,,False
-TECHNOE,Techno Elec.Engg,Screener: Civil Construction,247,903.1,False,RS <= +2 pp,-12.72,18.06,22.16,20.38,Bullish (Uptrend),45.62,,,,,,,,,,,,,,,,,,False
-WELENT,Welspun Enterp,Screener: Civil Construction,247,713.2,True,,2.14,20.92,27.25,15.07,Bullish (Uptrend),56.36,2026-09-26,OK,Screener 2026-09-26,10443.32,True,16.74,True,20.19,True,112.19,True,0.65,True,0.0,True,True,,True
+ABB,A B B,Screener: Heavy Electrical Equipment,247,7450.0,False,RS <= +2 pp,-3.02,17.07,28.19,12.42,Bullish (Uptrend),67.16,,,,,,,,,,,,,,,,,,False
+ACE,Action Const.Eq.,Screener: Construction Vehicles,247,1335.0,True,,14.81,40.12,37.06,7.76,Bullish (Uptrend),73.15,2026-09-26,OK,Screener 2026-09-26,14606.74,True,31.63,True,15.5,True,417.25,True,0.0,True,0.0,True,True,,True
+AEROFLEX,Aeroflex,Screener: Iron & Steel Products,247,497.85,False,RS <= +2 pp,-10.4,7.67,25.17,22.97,Bullish (Uptrend),50.56,,,,,,,,,,,,,,,,,,False
+AIAENG,AIA Engineering,Screener: Castings & Forgings,247,3299.4,False,RS <= +2 pp; trend Bearish,-24.31,33.74,13.44,23.22,Bearish (Downtrend),41.34,,,,,,,,,,,,,,,,,,False
+AJAXENGG,Ajax Engineering,Screener: Construction Vehicles,247,596.8,True,,2.27,27.25,21.54,12.74,Bullish (Uptrend),54.75,2026-09-26,OK,Screener 2026-09-26,6953.35,True,23.87,True,12.49,True,377.29,True,0.0,True,0.0,True,True,,True
+APARINDS,Apar Inds.,Screener: Other Electrical Equipment,247,15010.0,False,RS <= +2 pp; trend Bearish,-17.92,30.22,19.92,21.43,Bearish (Downtrend),51.56,,,,,,,,,,,,,,,,,,False
+APLAPOLLO,APL Apollo Tubes,Screener: Iron & Steel Products,247,1620.0,False,RS <= +2 pp; trend Bearish,-30.73,32.62,19.36,45.96,Bearish (Downtrend),29.78,,,,,,,,,,,,,,,,,,False
+ASTRAL,Astral,Screener: Plastic Products - Industrial,247,1255.1,False,RS <= +2 pp; trend Bearish,-20.32,24.47,18.0,26.3,Bearish (Downtrend),41.14,,,,,,,,,,,,,,,,,,False
+ATLANTAELE,Atlanta Electric,Screener: Heavy Electrical Equipment,247,1435.2,False,RS <= +2 pp; trend Bearish,-19.99,20.93,17.66,24.79,Bearish (Downtrend),40.55,,,,,,,,,,,,,,,,,,False
+AZAD,Azad Engineering,Screener: Heavy Electrical Equipment,247,2560.9,False,RS <= +2 pp,-12.39,22.2,23.56,21.49,Bullish (Uptrend),55.26,,,,,,,,,,,,,,,,,,False
+BHEL,B H E L,Screener: Heavy Electrical Equipment,247,446.5,False,RS <= +2 pp,1.4,10.82,26.66,19.21,Bullish (Uptrend),61.03,,,,,,,,,,,,,,,,,,False
+BALUFORGE,Balu Forge,Screener: Castings & Forgings,247,525.8,False,RS <= +2 pp,-19.92,14.06,22.87,21.55,Bullish (Uptrend),55.06,,,,,,,,,,,,,,,,,,False
+BANSALWIRE,Bansal Wire Inds,Screener: Iron & Steel Products,247,53.53,False,RS <= +2 pp,-18.07,11.44,18.99,18.41,Bullish (Uptrend),33.55,,,,,,,,,,,,,,,,,,False
+BEML,BEML Ltd,Screener: Construction Vehicles,247,2380.9,True,,17.72,32.51,38.37,8.91,Bullish (Uptrend),71.72,2026-09-26,OK,Screener 2026-09-26,16961.8,True,7.66,False,7.72,False,118.23,True,0.11,True,0.0,True,False,ROCE > 8%; OPM > 8%,False
+CARBORUNIV,Carborundum Uni.,Screener: Abrasives & Bearings,247,1044.4,False,RS <= +2 pp,-8.72,16.2,31.97,18.69,Bullish (Uptrend),49.32,,,,,,,,,,,,,,,,,,False
+CGPOWER,CG Power & Ind,Screener: Heavy Electrical Equipment,247,818.0,False,RS <= +2 pp; trend Bearish,-10.22,24.09,21.02,22.77,Bearish (Downtrend),51.1,,,,,,,,,,,,,,,,,,False
+CUMMINSIND,Cummins India,"Screener: Compressors, Pumps & Diesel Engines",247,4282.0,False,RS <= +2 pp,-19.78,17.97,27.49,23.39,Bullish (Uptrend),48.68,,,,,,,,,,,,,,,,,,False
+DEEDEV,DEE Development,Screener: Industrial Products,247,505.5,False,RS <= +2 pp; trend Bearish,-18.84,25.1,20.69,28.18,Bearish (Downtrend),46.61,,,,,,,,,,,,,,,,,,False
+DIACABS,Diamond Power,Screener: Other Electrical Equipment,247,346.7,False,RS <= +2 pp; trend Bearish,-3.01,11.97,17.87,22.11,Bearish (Downtrend),43.39,,,,,,,,,,,,,,,,,,False
+ELECON,Elecon Engg.Co,Screener: Heavy Electrical Equipment,247,446.7,True,,2.81,9.52,21.61,18.93,Bullish (Uptrend),51.69,2026-09-26,OK,Screener 2026-09-26,10283.13,True,20.86,True,20.95,True,314.22,True,0.12,True,0.0,True,True,,True
+ELGIEQUIP,Elgi Equipments,"Screener: Compressors, Pumps & Diesel Engines",247,561.45,False,RS <= +2 pp; trend Bearish,-12.95,16.85,17.45,19.7,Bearish (Downtrend),50.76,,,,,,,,,,,,,,,,,,False
+EMMVEE,Emmvee Photovol.,Screener: Other Electrical Equipment,247,265.8,False,RS <= +2 pp; trend Bearish,-20.22,16.08,22.84,25.71,Bearish (Downtrend),48.41,,,,,,,,,,,,,,,,,,False
+ESABINDIA,Esab India,Screener: Other Industrial Products,247,5227.5,False,RS <= +2 pp,-17.4,13.42,18.92,18.3,Bullish (Uptrend),47.97,,,,,,,,,,,,,,,,,,False
+FINCABLES,Finolex Cables,Screener: Cables - Electricals,247,1222.0,False,RS <= +2 pp; trend Bearish,-8.08,18.67,20.58,23.86,Bearish (Downtrend),50.85,,,,,,,,,,,,,,,,,,False
+FINPIPE,Finolex Inds.,Screener: Plastic Products - Industrial,247,143.06,False,RS <= +2 pp; trend Bearish,-13.13,13.06,15.26,18.99,Bearish (Downtrend),45.14,,,,,,,,,,,,,,,,,,False
+UTLSOLAR,Fujiyama Power,Screener: Other Electrical Equipment,247,296.1,False,RS <= +2 pp; trend Bearish,-36.37,26.78,22.75,30.08,Bearish (Downtrend),37.63,,,,,,,,,,,,,,,,,,False
+GVT&D,GE Vernova T&D,Screener: Heavy Electrical Equipment,247,4340.0,False,RS <= +2 pp,-2.22,11.55,25.97,22.42,Bullish (Uptrend),54.73,,,,,,,,,,,,,,,,,,False
+GENUSPOWER,Genus Power,Screener: Other Electrical Equipment,247,255.4,False,RS <= +2 pp; trend Bearish,-29.2,23.63,12.56,28.94,Bearish (Downtrend),36.04,,,,,,,,,,,,,,,,,,False
+GMMPFAUDLR,GMM Pfaudler,Screener: Industrial Products,247,1513.2,True,,45.15,19.99,39.17,12.3,Bullish (Uptrend),72.54,2026-09-26,OK,Screener 2026-09-26,6766.96,True,13.64,True,10.82,True,388.8,True,0.86,True,0.0,True,True,,True
+GOODLUCK,Goodluck India,Screener: Iron & Steel Products,247,513.7,False,trend Bearish,11.95,13.57,18.82,24.76,Bearish (Downtrend),42.34,,,,,,,,,,,,,,,,,,False
+GRAPHITE,Graphite India,Screener: Electrodes & Refractories,247,820.0,True,,15.58,12.35,25.88,17.07,Bullish (Uptrend),62.13,2026-09-26,OK,Screener 2026-09-26,16034.48,True,4.58,False,2.97,False,82.54,True,0.06,True,0.0,True,False,ROCE > 8%; OPM > 8%,False
+GREAVESCOT,Greaves Cotton,"Screener: Compressors, Pumps & Diesel Engines",247,346.3,True,,75.89,49.34,47.4,4.02,Bullish (Uptrend),83.19,2026-09-26,OK,Screener 2026-09-26,5469.23,True,10.11,True,6.51,False,32.58,True,0.28,True,0.0,True,False,OPM > 8%,False
+GRINDWELL,Grindwell Norton,Screener: Abrasives & Bearings,247,1753.0,False,RS <= +2 pp; trend Bearish,-17.04,18.7,14.52,21.3,Bearish (Downtrend),35.91,,,,,,,,,,,,,,,,,,False
+HBLENGINE,HBL Engineering,Screener: Other Industrial Products,247,737.3,False,trend Bearish,7.14,18.16,13.39,27.44,Bearish (Downtrend),40.12,,,,,,,,,,,,,,,,,,False
+POWERINDIA,Hitachi Energy,Screener: Heavy Electrical Equipment,247,32270.0,False,RS <= +2 pp,-5.41,19.16,32.63,15.93,Bullish (Uptrend),60.25,,,,,,,,,,,,,,,,,,False
+HONAUT,Honeywell Auto,Screener: Industrial Products,247,29230.0,False,RS <= +2 pp; trend Bearish,-22.45,29.18,15.05,25.28,Bearish (Downtrend),38.33,,,,,,,,,,,,,,,,,,False
+INGERRAND,Ingersoll-Rand,"Screener: Compressors, Pumps & Diesel Engines",247,3876.8,False,RS <= +2 pp; trend Bearish,-22.47,11.56,21.8,22.78,Bearish (Downtrend),44.26,,,,,,,,,,,,,,,,,,False
+INOXINDIA,Inox India,Screener: Other Industrial Products,247,2224.5,True,,2.39,21.55,28.93,11.04,Bullish (Uptrend),62.72,2026-09-26,OK,Screener 2026-09-26,19575.87,True,33.48,True,21.13,True,116.65,True,0.07,True,0.0,True,True,,True
+INOXWIND,Inox Wind,Screener: Heavy Electrical Equipment,247,53.3,False,RS <= +2 pp; trend Bearish,-27.99,35.56,12.3,34.77,Bearish (Downtrend),33.19,,,,,,,,,,,,,,,,,,False
+JINDALSAW,Jindal Saw,Screener: Iron & Steel Products,247,236.67,False,RS <= +2 pp; trend Bearish,-25.54,17.66,16.35,26.76,Bearish (Downtrend),38.14,,,,,,,,,,,,,,,,,,False
+JWL,Jupiter Wagons,Screener: Railway Wagons,247,205.96,False,RS <= +2 pp,-18.2,18.48,32.67,27.85,Bullish (Uptrend),49.46,,,,,,,,,,,,,,,,,,False
+JYOTICNC,Jyoti CNC Auto.,Screener: Industrial Products,247,1126.2,True,,6.12,22.92,28.24,12.94,Bullish (Uptrend),65.17,2026-09-26,OK,Screener 2026-09-26,24222.83,True,21.32,True,24.43,True,54.39,True,0.43,True,20.92,False,False,Pledged percentage < 15%,False
+KANOHAR,Kanohar Elect.,Screener: Heavy Electrical Equipment,52,1059.3,True,,34.2,25.08,25.62,13.64,Bullish (Uptrend),57.42,2026-09-26,OK,Screener 2026-09-26,6830.26,True,54.32,True,27.64,True,25.84,True,0.1,True,0.0,True,True,,True
+KARAMTARA,Karamtara Engg.,Screener: Heavy Electrical Equipment,51,391.45,True,,5.03,13.69,26.78,16.15,Bullish (Uptrend),61.84,2026-09-26,OK,Screener 2026-09-26,11543.78,True,23.41,True,11.6,True,675.15,True,0.91,True,0.0,True,True,,True
+KEI,KEI Industries,Screener: Cables - Electricals,247,3763.2,False,RS <= +2 pp; trend Bearish,-34.67,35.61,13.49,29.75,Bearish (Downtrend),40.01,,,,,,,,,,,,,,,,,,False
+KENNAMET,Kennametal India,Screener: Industrial Products,155,3437.7,False,RS <= +2 pp; trend Bearish,-27.18,17.43,19.07,28.32,Bearish (Downtrend),38.03,,,,,,,,,,,,,,,,,,False
+KIRLOSBROS,Kirl. Brothers,"Screener: Compressors, Pumps & Diesel Engines",247,1567.4,False,RS <= +2 pp,-20.37,11.32,19.62,16.19,Bullish (Uptrend),41.56,,,,,,,,,,,,,,,,,,False
+KIRLPNU,Kirl.Pneumatic,"Screener: Compressors, Pumps & Diesel Engines",247,638.35,False,RS <= +2 pp,-13.98,18.02,18.68,16.69,Bullish (Uptrend),54.21,,,,,,,,,,,,,,,,,,False
+KIRLOSENG,Kirloskar Oil,"Screener: Compressors, Pumps & Diesel Engines",247,1784.2,False,RS <= +2 pp,-18.2,17.08,23.15,18.35,Bullish (Uptrend),51.08,,,,,,,,,,,,,,,,,,False
+KRN,KRN Heat Exchan,Screener: Other Industrial Products,247,1008.9,False,RS <= +2 pp,-39.56,20.11,28.15,27.21,Bullish (Uptrend),45.88,,,,,,,,,,,,,,,,,,False
+KSB,KSB,"Screener: Compressors, Pumps & Diesel Engines",247,641.05,False,RS <= +2 pp; trend Bearish,-21.48,22.01,16.89,20.34,Bearish (Downtrend),37.62,,,,,,,,,,,,,,,,,,False
+KSHINTL,KSH Internationa,Screener: Cables - Electricals,232,1003.2,False,RS <= +2 pp,1.85,16.7,19.99,15.91,Bullish (Uptrend),49.18,,,,,,,,,,,,,,,,,,False
+LLOYDSENGG,Lloyds Engineeri,Screener: Industrial Products,247,81.24,False,RS <= +2 pp; trend Bearish,-8.58,13.85,16.62,21.69,Bearish (Downtrend),42.94,,,,,,,,,,,,,,,,,,False
+LMW,LMW,Screener: Industrial Products,247,17091.0,False,RS <= +2 pp,-11.81,14.8,20.4,16.89,Bullish (Uptrend),50.61,,,,,,,,,,,,,,,,,,False
+LCL,Lohia Corp,Screener: Industrial Products,85,440.95,False,RS <= +2 pp; trend Bearish,-24.2,25.83,12.03,27.12,Bearish (Downtrend),28.8,,,,,,,,,,,,,,,,,,False
+MAHSEAMLES,Mah. Seamless,Screener: Iron & Steel Products,247,480.0,False,RS <= +2 pp; trend Bearish,-29.69,32.87,15.83,30.84,Bearish (Downtrend),34.01,,,,,,,,,,,,,,,,,,False
+MANINDS,Man Industries,Screener: Iron & Steel Products,247,738.25,False,RS <= +2 pp,-6.13,16.56,24.9,24.22,Bullish (Uptrend),45.79,,,,,,,,,,,,,,,,,,False
+MTARTECH,MTAR Technologie,Screener: Other Electrical Equipment,247,7037.5,False,RS <= +2 pp,-1.66,26.11,42.43,19.18,Bullish (Uptrend),64.22,,,,,,,,,,,,,,,,,,False
+OMNI,Omnitech Engg.,Screener: Industrial Products,183,588.5,False,RS <= +2 pp,1.82,26.61,26.41,24.77,Bullish (Uptrend),51.91,,,,,,,,,,,,,,,,,,False
+POLYCAB,Polycab India,Screener: Cables - Electricals,247,7545.0,False,RS <= +2 pp; trend Bearish,-19.21,29.7,15.82,25.58,Bearish (Downtrend),44.08,,,,,,,,,,,,,,,,,,False
+POWERICA,Powerica Ltd,Screener: Heavy Electrical Equipment,165,480.35,False,RS <= +2 pp; trend Bearish,-9.45,28.75,11.96,25.01,Bearish (Downtrend),43.2,,,,,,,,,,,,,,,,,,False
+PRAJIND,Praj Industries,Screener: Industrial Products,247,254.88,False,RS <= +2 pp,-28.97,32.74,26.67,19.81,Bullish (Uptrend),51.15,,,,,,,,,,,,,,,,,,False
+PREMIERENE,Premier Energies,Screener: Other Electrical Equipment,247,821.0,False,RS <= +2 pp; trend Bearish,-21.26,21.43,15.27,21.56,Bearish (Downtrend),40.73,,,,,,,,,,,,,,,,,,False
+QPOWER,Quality Power El,Screener: Heavy Electrical Equipment,247,1642.7,True,,12.54,14.84,26.86,17.33,Bullish (Uptrend),63.26,2026-09-26,OK,Screener 2026-09-26,11754.47,True,31.53,True,18.59,True,80.28,True,0.07,True,0.0,True,True,,True
+RRKABEL,R R Kabel,Screener: Cables - Electricals,247,1706.6,False,RS <= +2 pp; trend Bearish,-43.49,42.23,12.07,35.48,Bearish (Downtrend),23.6,,,,,,,,,,,,,,,,,,False
+RPEL,Raghav Product.,Screener: Electrodes & Refractories,247,2017.7,True,,13.17,27.56,30.19,15.24,Bullish (Uptrend),65.35,2026-09-26,OK,Screener 2026-09-26,7804.44,True,30.3,True,29.76,True,37.0,True,0.02,True,0.0,True,True,,True
+RAMRAT,Ram Ratna Wires,Screener: Other Electrical Equipment,247,504.15,False,RS <= +2 pp; trend Bearish,-17.06,25.37,12.74,25.43,Bearish (Downtrend),39.48,,,,,,,,,,,,,,,,,,False
+RATNAMANI,Ratnamani Metals,Screener: Iron & Steel Products,247,2280.2,False,RS <= +2 pp; trend Bearish,-14.91,15.7,17.42,26.36,Bearish (Downtrend),38.21,,,,,,,,,,,,,,,,,,False
+RHIM,RHI Magnesita,Screener: Electrodes & Refractories,247,356.65,False,RS <= +2 pp,-5.67,14.7,22.5,19.48,Bullish (Uptrend),51.49,,,,,,,,,,,,,,,,,,False
+SAATVIKGL,Saatvik Green,Screener: Other Electrical Equipment,247,421.05,False,RS <= +2 pp,-2.53,29.42,31.41,8.79,Bullish (Uptrend),71.85,,,,,,,,,,,,,,,,,,False
+SCHNEIDER,Schneider Elect.,Screener: Heavy Electrical Equipment,247,1113.3,False,RS <= +2 pp,-9.61,28.7,25.99,18.07,Bullish (Uptrend),54.88,,,,,,,,,,,,,,,,,,False
+SHAKTIPUMP,Shakti Pumps,"Screener: Compressors, Pumps & Diesel Engines",247,352.0,False,RS <= +2 pp; trend Bearish,-30.91,26.09,23.21,26.26,Bearish (Downtrend),39.96,,,,,,,,,,,,,,,,,,False
+SHANTIGEAR,Shanthi Gears,Screener: Industrial Products,247,482.6,False,RS <= +2 pp; trend Bearish,-9.02,12.9,17.96,19.06,Bearish (Downtrend),40.48,,,,,,,,,,,,,,,,,,False
+SBCL,Shivalik Bimetal,Screener: Iron & Steel Products,247,1153.6,True,,7.72,15.12,35.83,16.25,Bullish (Uptrend),68.16,2026-09-26,OK,Screener 2026-09-26,6650.4,True,26.57,True,23.03,True,54.89,True,0.15,True,0.0,True,True,,True
+SIEMENS,Siemens,Screener: Heavy Electrical Equipment,247,3749.5,False,RS <= +2 pp,-10.54,15.59,21.47,16.85,Bullish (Uptrend),61.17,,,,,,,,,,,,,,,,,,False
+ENRIN,Siemens Ener.Ind,Screener: Heavy Electrical Equipment,247,3320.0,False,RS <= +2 pp,0.15,20.1,33.61,17.74,Bullish (Uptrend),65.08,,,,,,,,,,,,,,,,,,False
+SKFINDIA,SKF India,Screener: Abrasives & Bearings,247,1426.6,False,RS <= +2 pp; trend Bearish,-11.44,11.81,13.94,18.98,Bearish (Downtrend),44.83,,,,,,,,,,,,,,,,,,False
+SKFINDUS,SKF India Indus.,Screener: Abrasives & Bearings,244,2643.3,False,RS <= +2 pp,-12.7,16.05,26.45,14.83,Bullish (Uptrend),61.41,,,,,,,,,,,,,,,,,,False
+SKIPPER,Skipper,Screener: Heavy Electrical Equipment,247,512.45,False,RS <= +2 pp,-8.42,12.61,22.87,19.57,Bullish (Uptrend),52.24,,,,,,,,,,,,,,,,,,False
+SETL,Standard Engineering Technology,Screener: Industrial Products,215,383.9,True,,3.17,15.93,31.08,23.18,Bullish (Uptrend),56.4,2026-09-26,OK,Screener 2026-09-26,8030.54,True,14.68,True,15.2,True,45.33,True,0.1,True,21.38,False,False,Pledged percentage < 15%,False
+SUPREMEIND,Supreme Inds.,Screener: Plastic Products - Industrial,247,3244.0,False,RS <= +2 pp; trend Bearish,-13.04,18.69,25.35,26.75,Bearish (Downtrend),47.54,,,,,,,,,,,,,,,,,,False
+SUZLON,Suzlon Energy,Screener: Heavy Electrical Equipment,247,35.63,False,RS <= +2 pp; trend Bearish,-26.09,29.02,14.96,28.58,Bearish (Downtrend),38.12,,,,,,,,,,,,,,,,,,False
+TARIL,T R I L,Screener: Heavy Electrical Equipment,247,299.95,False,RS <= +2 pp,-3.39,13.41,23.33,19.84,Bullish (Uptrend),48.32,,,,,,,,,,,,,,,,,,False
+TDPOWERSYS,TD Power Systems,Screener: Heavy Electrical Equipment,247,653.05,False,RS <= +2 pp,-15.47,15.79,23.9,20.79,Bullish (Uptrend),49.55,,,,,,,,,,,,,,,,,,False
+TIIL,Technocraf.Inds.,Screener: Iron & Steel Products,247,2811.8,False,RS <= +2 pp,-16.84,23.41,19.32,11.1,Bullish (Uptrend),52.55,,,,,,,,,,,,,,,,,,False
+TEGA,Tega Inds.,Screener: Industrial Products,247,1621.3,False,RS <= +2 pp; trend Bearish,-4.49,18.72,17.47,19.52,Bearish (Downtrend),45.84,,,,,,,,,,,,,,,,,,False
+TEXRAIL,Texmaco Rail,Screener: Railway Wagons,247,123.13,True,,10.27,28.88,32.0,9.0,Bullish (Uptrend),62.25,2026-09-26,OK,Screener 2026-09-26,5113.07,True,11.15,True,8.91,True,362.67,True,0.38,True,0.0,True,True,,True
+THERMAX,Thermax,Screener: Heavy Electrical Equipment,247,2681.2,False,RS <= +2 pp; trend Bearish,-34.26,43.56,12.52,30.59,Bearish (Downtrend),34.47,,,,,,,,,,,,,,,,,,False
+TIMKEN,Timken India,Screener: Abrasives & Bearings,247,3079.5,False,RS <= +2 pp,-4.47,23.33,23.09,12.62,Bullish (Uptrend),52.91,,,,,,,,,,,,,,,,,,False
+TITAGARH,Titagarh Rail,Screener: Railway Wagons,247,759.1,False,RS <= +2 pp,-11.36,23.4,28.37,13.33,Bullish (Uptrend),59.52,,,,,,,,,,,,,,,,,,False
+TRANSRAILL,Transrail Light,Screener: Heavy Electrical Equipment,247,425.15,False,RS <= +2 pp; trend Bearish,-8.33,11.04,19.67,23.68,Bearish (Downtrend),43.49,,,,,,,,,,,,,,,,,,False
+TRITURBINE,Triveni Turbine,Screener: Heavy Electrical Equipment,247,458.75,False,RS <= +2 pp; trend Bearish,-23.18,35.36,14.89,28.26,Bearish (Downtrend),40.54,,,,,,,,,,,,,,,,,,False
+UNIVCABLES,Universal Cables,Screener: Cables - Electricals,247,1151.6,False,RS <= +2 pp; trend Bearish,-34.22,22.72,18.62,19.16,Bearish (Downtrend),44.5,,,,,,,,,,,,,,,,,,False
+USHAMART,Usha Martin,Screener: Iron & Steel Products,247,450.55,False,RS <= +2 pp; trend Bearish,-10.74,16.49,14.86,25.47,Bearish (Downtrend),41.79,,,,,,,,,,,,,,,,,,False
+VESUVIUS,Vesuvius India,Screener: Electrodes & Refractories,247,369.75,False,RS <= +2 pp,-14.52,19.2,24.66,15.47,Bullish (Uptrend),47.38,,,,,,,,,,,,,,,,,,False
+VIKRAMSOLR,Vikram Solar,Screener: Other Electrical Equipment,247,137.27,False,RS <= +2 pp,-22.75,15.32,22.2,15.99,Bullish (Uptrend),46.67,,,,,,,,,,,,,,,,,,False
+VOLTAMP,Volt.Transform.,Screener: Heavy Electrical Equipment,247,9606.0,False,RS <= +2 pp; trend Bearish,-15.21,29.82,13.18,21.44,Bearish (Downtrend),43.52,,,,,,,,,,,,,,,,,,False
+WAAREEENER,Waaree Energies,Screener: Other Electrical Equipment,247,2350.0,False,RS <= +2 pp; trend Bearish,-13.22,11.52,19.8,23.03,Bearish (Downtrend),43.51,,,,,,,,,,,,,,,,,,False
+WAAREERTL,Waaree Renewab.,Screener: Other Electrical Equipment,247,757.6,False,RS <= +2 pp,-16.02,22.43,34.37,21.04,Bullish (Uptrend),52.88,,,,,,,,,,,,,,,,,,False
+WELCORP,Welspun Corp,Screener: Iron & Steel Products,247,2364.2,False,RS <= +2 pp,-2.64,20.12,20.72,18.84,Bullish (Uptrend),53.62,,,,,,,,,,,,,,,,,,False
+AFCONS,Afcons Infrastr.,Screener: Civil Construction,247,235.26,False,RS <= +2 pp,-20.16,23.81,36.55,11.5,Bullish (Uptrend),57.07,,,,,,,,,,,,,,,,,,False
+CEIGALL,Ceigall India,Screener: Civil Construction,247,377.05,False,trend Bearish,8.34,17.13,13.26,25.5,Bearish (Downtrend),46.66,,,,,,,,,,,,,,,,,,False
+CEMPRO,Cemindia Project,Screener: Civil Construction,247,1324.3,True,,2.2,28.13,20.48,19.33,Bullish (Uptrend),50.34,2026-09-26,OK,Screener 2026-09-26,21597.14,True,32.76,True,10.35,True,499.78,True,0.42,True,0.0,True,True,,True
+DBL,Dilip Buildcon,Screener: Civil Construction,247,393.0,False,RS <= +2 pp,-5.66,10.38,22.2,19.16,Bullish (Uptrend),49.12,,,,,,,,,,,,,,,,,,False
+ENGINERSIN,Engineers India,Screener: Civil Construction,247,306.25,True,,18.47,23.59,28.92,15.32,Bullish (Uptrend),57.02,2026-09-26,OK,Screener 2026-09-26,17740.87,True,30.4,True,19.35,True,319.02,True,0.01,True,0.0,True,True,,True
+GRINFRA,G R Infraproject,Screener: Civil Construction,247,739.8,False,RS <= +2 pp; trend Bearish,-19.18,18.55,15.58,24.94,Bearish (Downtrend),37.64,,,,,,,,,,,,,,,,,,False
+HCC,Hind.Construct.,Screener: Civil Construction,247,15.63,False,RS <= +2 pp; trend Bearish,-38.8,32.06,15.25,30.4,Bearish (Downtrend),34.11,,,,,,,,,,,,,,,,,,False
+IRB,IRB Infra.Devl.,Screener: Civil Construction,247,16.97,False,RS <= +2 pp,-13.25,17.35,22.02,20.54,Bullish (Uptrend),43.49,,,,,,,,,,,,,,,,,,False
+IRCON,Ircon Intl.,Screener: Civil Construction,247,107.46,False,RS <= +2 pp,-14.44,18.42,21.93,16.88,Bullish (Uptrend),49.27,,,,,,,,,,,,,,,,,,False
+ISGEC,ISGEC Heavy,Screener: Civil Construction,247,990.9,True,,23.35,32.21,17.79,12.36,Bullish (Uptrend),55.06,2026-09-26,OK,Screener 2026-09-26,6548.17,True,11.22,True,8.32,True,764.97,True,0.35,True,0.0,True,True,,True
+KPIL,Kalpataru Proj.,Screener: Civil Construction,247,1321.8,False,RS <= +2 pp,-6.89,7.57,17.73,17.02,Bullish (Uptrend),44.26,,,,,,,,,,,,,,,,,,False
+KEC,KEC International,Screener: Civil Construction,247,291.25,False,RS <= +2 pp; trend Bearish,-33.83,31.41,15.92,30.83,Bearish (Downtrend),31.02,,,,,,,,,,,,,,,,,,False
+LT,Larsen & Toubro,Screener: Civil Construction,247,4110.0,False,RS <= +2 pp,-0.65,43.07,22.92,12.47,Bullish (Uptrend),55.08,,,,,,,,,,,,,,,,,,False
+NBCC,NBCC,Screener: Civil Construction,247,74.7,False,RS <= +2 pp; trend Bearish,-16.86,18.61,17.81,23.85,Bearish (Downtrend),43.22,,,,,,,,,,,,,,,,,,False
+NCC,NCC,Screener: Civil Construction,247,126.77,False,RS <= +2 pp,-16.81,16.27,22.37,19.87,Bullish (Uptrend),46.66,,,,,,,,,,,,,,,,,,False
+POWERMECH,Power Mech Proj.,Screener: Civil Construction,247,2461.8,False,RS <= +2 pp,-6.84,15.37,23.63,16.25,Bullish (Uptrend),62.01,,,,,,,,,,,,,,,,,,False
+RVNL,Rail Vikas,Screener: Civil Construction,247,187.41,False,RS <= +2 pp; trend Bearish,-14.75,12.19,20.57,24.43,Bearish (Downtrend),45.07,,,,,,,,,,,,,,,,,,False
+RITES,Rites,Screener: Civil Construction,247,185.29,False,RS <= +2 pp; trend Bearish,-16.85,11.75,14.42,20.62,Bearish (Downtrend),38.57,,,,,,,,,,,,,,,,,,False
+TECHNOE,Techno Elec.Engg,Screener: Civil Construction,247,978.7,False,RS <= +2 pp,-6.8,19.82,38.62,15.5,Bullish (Uptrend),61.56,,,,,,,,,,,,,,,,,,False
+WELENT,Welspun Enterp,Screener: Civil Construction,247,720.0,True,,5.18,21.91,29.3,14.18,Bullish (Uptrend),58.0,2026-09-26,OK,Screener 2026-09-26,10443.32,True,16.74,True,20.19,True,112.19,True,0.65,True,0.0,True,True,,True
