@@ -1,158 +1,158 @@
 symbol,sector,current_price,latest_rsi,latest_adx,trend_direction,rs_score_vs_nifty500,nearest_support,nearest_resistance
-ACC,Cement,1192.3,41.49,26.25,Bearish (Downtrend),-9.4,1188.1,1208.8
-AMBUJACEM,Cement,368.0,41.08,28.48,Bearish (Downtrend),-11.62,367.0,373.9
-BIRLACORPN,Cement,806.65,45.6,12.93,Bearish (Downtrend),-11.4,805.4,824.0
-DALBHARAT,Cement,1452.3,39.55,16.16,Bearish (Downtrend),-22.72,1425.4,1600.0
-GRASIM,Cement,3026.0,44.71,22.52,Bearish (Downtrend),-11.55,3021.0,3045.0
-INDIACEM,Cement,302.65,39.9,19.49,Bearish (Downtrend),-19.01,302.05,348.6
-JKCEMENT,Cement,5198.0,46.66,17.79,Bearish (Downtrend),-0.76,5165.0,5229.0
-JKLAKSHMI,Cement,530.65,60.92,28.18,Bullish (Uptrend),-1.86,527.35,532.85
-JSWCEMENT,Cement,126.14,53.41,35.16,Bullish (Uptrend),-2.0,125.4,126.5
-NUVOCO,Cement,361.1,58.57,27.52,Bullish (Uptrend),8.74,337.85,361.75
-PRSMJOHNSN,Cement,102.83,42.26,23.24,Bearish (Downtrend),-10.64,101.7,103.75
-SHREECEM,Cement,24100.0,44.63,31.0,Bearish (Downtrend),-0.52,24070.0,24140.0
-STARCEMENT,Cement,170.08,45.09,14.52,Bearish (Downtrend),-11.49,167.62,177.23
-RAMCOCEM,Cement,798.7,44.59,32.74,Bearish (Downtrend),-11.87,797.5,827.55
-ULTRACEMCO,Cement,11869.0,44.28,41.16,Bearish (Downtrend),1.0,11800.0,11876.0
-ABB,Capital Goods,7443.0,66.74,19.17,Bullish (Uptrend),-2.48,7306.0,7480.0
-ACE,Capital Goods,1320.7,69.58,42.36,Bullish (Uptrend),17.63,1140.1,1329.3
-AEROFLEX,Capital Goods,505.5,52.66,8.12,Bullish (Uptrend),-11.54,497.1,508.0
-AIAENG,Capital Goods,3205.6,35.57,33.45,Bearish (Downtrend),-27.57,3198.0,3483.2
-AJAXENGG,Capital Goods,589.8,51.83,26.06,Bullish (Uptrend),-0.35,588.0,593.4
-APARINDS,Capital Goods,15567.0,57.09,27.42,Bullish (Uptrend),-13.65,15531.0,15600.0
-APLAPOLLO,Capital Goods,1587.7,29.31,33.93,Bearish (Downtrend),-32.04,1342.2,1781.3
-ASTRAL,Capital Goods,1226.0,36.77,23.41,Bearish (Downtrend),-21.76,1215.5,1438.0
-ATLANTAELE,Capital Goods,1401.8,37.1,20.85,Bearish (Downtrend),-26.24,1381.0,1444.9
-AZAD,Capital Goods,2602.5,57.81,19.77,Bullish (Uptrend),-11.61,2575.3,2664.0
-BHEL,Capital Goods,437.5,55.39,10.8,Bullish (Uptrend),-0.54,408.15,438.2
-BALUFORGE,Capital Goods,519.1,52.3,12.75,Bearish (Downtrend),-19.64,502.7,520.0
-BANSALWIRE,Capital Goods,52.94,34.64,10.42,Bearish (Downtrend),-20.33,52.61,53.09
-BEML,Capital Goods,2355.6,68.76,35.85,Bullish (Uptrend),16.45,1913.1,2383.3
-CARBORUNIV,Capital Goods,1024.4,45.76,16.63,Bullish (Uptrend),-10.03,1021.0,1037.55
-CGPOWER,Capital Goods,815.8,50.14,21.44,Bearish (Downtrend),-10.98,815.35,819.6
-CUMMINSIND,Capital Goods,4321.0,50.52,17.33,Bullish (Uptrend),-18.47,4316.0,4368.0
-DEEDEV,Capital Goods,501.8,46.03,22.23,Bearish (Downtrend),-22.15,501.05,511.0
-DIACABS,Capital Goods,381.95,59.78,11.8,Bullish (Uptrend),9.03,338.15,387.5
-ELECON,Capital Goods,439.4,48.18,9.02,Bearish (Downtrend),3.47,435.55,441.9
-ELGIEQUIP,Capital Goods,568.8,54.2,15.0,Bullish (Uptrend),-12.67,568.65,574.7
-EMMVEE,Capital Goods,266.95,49.28,14.83,Bearish (Downtrend),-19.49,266.55,269.21
-ESABINDIA,Capital Goods,5156.5,43.21,12.27,Bearish (Downtrend),-19.15,5127.0,5344.0
-FINCABLES,Capital Goods,1174.2,44.35,16.58,Bearish (Downtrend),-9.05,1117.0,1184.8
-FINPIPE,Capital Goods,140.82,41.24,13.68,Bearish (Downtrend),-12.46,140.1,151.65
-UTLSOLAR,Capital Goods,326.4,48.84,25.19,Bearish (Downtrend),-28.79,321.2,328.4
-GVT&D,Capital Goods,4268.0,51.06,10.78,Bearish (Downtrend),-4.41,4251.8,4297.3
-GENUSPOWER,Capital Goods,248.15,32.0,26.14,Bearish (Downtrend),-27.43,247.69,262.85
-GMMPFAUDLR,Capital Goods,1439.4,63.42,23.03,Bullish (Uptrend),29.7,1290.6,1445.4
-GOODLUCK,Capital Goods,502.45,38.31,14.21,Bearish (Downtrend),7.83,499.4,505.33
-GRAPHITE,Capital Goods,826.25,62.13,13.88,Bullish (Uptrend),9.63,756.9,828.5
-GREAVESCOT,Capital Goods,345.15,81.54,53.76,Bullish (Uptrend),71.38,216.8,365.0
-GRINDWELL,Capital Goods,1735.2,34.73,18.93,Bearish (Downtrend),-15.62,1726.1,1735.8
-HBLENGINE,Capital Goods,731.3,39.22,20.63,Bearish (Downtrend),7.83,726.35,733.15
-POWERINDIA,Capital Goods,32260.0,59.15,20.54,Bullish (Uptrend),-4.28,32005.0,32295.0
-HONAUT,Capital Goods,29105.0,37.37,28.98,Bearish (Downtrend),-21.31,29085.0,30700.0
-INGERRAND,Capital Goods,3859.2,43.15,10.6,Bearish (Downtrend),-22.61,3816.7,3950.0
-INOXINDIA,Capital Goods,2310.2,67.57,25.49,Bullish (Uptrend),3.55,1980.0,2313.4
-INOXWIND,Capital Goods,51.9,30.52,37.68,Bearish (Downtrend),-28.44,51.5,68.39
-JINDALSAW,Capital Goods,235.2,37.12,19.03,Bearish (Downtrend),-27.18,234.18,239.0
-JWL,Capital Goods,203.29,48.17,16.5,Bullish (Uptrend),-19.23,201.0,218.79
-JYOTICNC,Capital Goods,1119.3,63.52,23.92,Bullish (Uptrend),10.05,995.55,1134.6
-KANOHAR,Capital Goods,1017.9,50.92,24.86,Bullish (Uptrend),28.64,961.2,1047.8
-KARAMTARA,Capital Goods,404.8,63.22,17.38,Bullish (Uptrend),8.77,346.35,409.7
-KEI,Capital Goods,3685.0,36.46,35.76,Bearish (Downtrend),-34.21,3666.1,4205.0
-KENNAMET,Capital Goods,3448.7,39.24,17.73,Bearish (Downtrend),-27.45,3441.1,3614.9
-KIRLOSBROS,Capital Goods,1581.3,44.42,12.04,Bullish (Uptrend),-19.28,1581.2,1645.0
-KIRLPNU,Capital Goods,655.3,58.83,17.08,Bullish (Uptrend),-14.61,645.95,666.0
-KIRLOSENG,Capital Goods,1779.8,50.17,17.41,Bullish (Uptrend),-19.88,1775.0,1810.0
-KRN,Capital Goods,1069.7,53.12,19.68,Bullish (Uptrend),-33.08,1048.5,1087.75
-KSB,Capital Goods,650.95,43.14,19.72,Bearish (Downtrend),-24.51,649.05,679.1
-KSHINTL,Capital Goods,1107.9,65.32,18.89,Bullish (Uptrend),13.14,975.6,1125.9
-LLOYDSENGG,Capital Goods,83.47,48.14,12.99,Bullish (Uptrend),-4.06,82.36,88.8
-LMW,Capital Goods,18105.0,64.23,17.29,Bullish (Uptrend),-7.88,17469.0,18248.0
-LCL,Capital Goods,469.8,42.64,24.64,Bearish (Downtrend),-16.72,461.0,547.7
-MAHSEAMLES,Capital Goods,479.65,34.82,33.13,Bearish (Downtrend),-29.27,458.15,544.75
-MANINDS,Capital Goods,709.65,41.52,14.7,Bearish (Downtrend),-10.07,705.85,735.0
-MTARTECH,Capital Goods,7019.0,63.78,27.42,Bullish (Uptrend),-2.07,6750.0,7047.5
-OMNI,Capital Goods,590.0,52.16,23.04,Bearish (Downtrend),7.04,582.2,590.1
-POLYCAB,Capital Goods,7349.0,38.33,28.65,Bearish (Downtrend),-20.5,7293.0,7382.5
-POWERICA,Capital Goods,491.5,48.86,28.3,Bearish (Downtrend),-7.18,490.65,498.0
-PRAJIND,Capital Goods,256.29,52.01,30.3,Bullish (Uptrend),-27.8,255.3,262.97
-PREMIERENE,Capital Goods,815.0,39.5,21.2,Bearish (Downtrend),-22.65,813.7,816.6
-QPOWER,Capital Goods,1712.4,65.85,17.38,Bullish (Uptrend),11.97,1400.0,1750.1
-RRKABEL,Capital Goods,1659.5,21.34,43.54,Bearish (Downtrend),-45.29,1652.0,1799.0
-RPEL,Capital Goods,2058.8,67.03,28.65,Bullish (Uptrend),16.09,1723.1,2074.8
-RAMRAT,Capital Goods,508.0,42.32,26.14,Bearish (Downtrend),-14.02,507.0,520.0
-RATNAMANI,Capital Goods,2246.7,35.4,16.47,Bearish (Downtrend),-16.87,2233.0,2395.8
-RHIM,Capital Goods,352.55,48.22,12.71,Bearish (Downtrend),-7.36,352.0,374.0
-SAATVIKGL,Capital Goods,415.45,66.24,31.68,Bullish (Uptrend),-4.31,415.15,417.3
-SCHNEIDER,Capital Goods,1121.1,55.68,27.19,Bullish (Uptrend),-8.77,1115.0,1158.0
-SHAKTIPUMP,Capital Goods,376.3,51.69,25.66,Bullish (Uptrend),-24.38,353.8,414.9
-SHANTIGEAR,Capital Goods,467.0,35.53,12.97,Bearish (Downtrend),-15.11,463.2,471.0
-SBCL,Capital Goods,1181.2,67.95,18.52,Bullish (Uptrend),9.61,1014.3,1184.9
-SIEMENS,Capital Goods,3665.0,53.35,14.77,Bullish (Uptrend),-12.17,3662.1,3718.9
-ENRIN,Capital Goods,3359.8,64.44,22.51,Bullish (Uptrend),2.79,3265.0,3368.0
-SKFINDIA,Capital Goods,1419.0,42.75,12.63,Bearish (Downtrend),-10.46,1404.0,1466.0
-SKFINDUS,Capital Goods,2746.6,66.66,19.29,Bullish (Uptrend),-10.1,2729.9,2749.8
-SKIPPER,Capital Goods,521.9,54.78,13.28,Bullish (Uptrend),-5.48,520.1,523.9
-SETL,Capital Goods,413.45,64.93,17.59,Bullish (Uptrend),3.71,393.0,422.0
-SUPREMEIND,Capital Goods,3146.3,41.57,17.79,Bearish (Downtrend),-15.84,3141.0,3384.0
-SUZLON,Capital Goods,35.2,35.95,30.44,Bearish (Downtrend),-27.41,35.16,39.59
-TARIL,Capital Goods,298.9,47.5,12.28,Bullish (Uptrend),-6.35,295.1,299.25
-TDPOWERSYS,Capital Goods,684.2,54.92,14.64,Bullish (Uptrend),-12.85,680.0,687.0
-TIIL,Capital Goods,2725.2,45.59,21.42,Bullish (Uptrend),-19.71,2688.1,2749.0
-TEGA,Capital Goods,1591.9,42.92,16.57,Bearish (Downtrend),-1.75,1582.4,1665.6
-TEXRAIL,Capital Goods,119.4,56.34,31.35,Bullish (Uptrend),2.49,119.09,119.92
-THERMAX,Capital Goods,2746.9,41.93,38.08,Bullish (Uptrend),-32.92,2744.0,2892.4
-TIMKEN,Capital Goods,2971.2,40.6,22.28,Bullish (Uptrend),-10.54,2966.3,3109.5
-TITAGARH,Capital Goods,740.2,51.18,23.52,Bullish (Uptrend),-14.35,735.65,741.7
-TRANSRAILL,Capital Goods,417.15,39.84,11.63,Bearish (Downtrend),-6.87,416.05,466.9
-TRITURBINE,Capital Goods,479.6,50.55,30.89,Bullish (Uptrend),-20.21,478.5,481.8
-UNIVCABLES,Capital Goods,1112.7,40.63,20.39,Bearish (Downtrend),-35.45,1100.1,1234.0
-USHAMART,Capital Goods,449.8,41.69,18.4,Bearish (Downtrend),-13.08,448.75,450.75
-VESUVIUS,Capital Goods,359.0,42.64,18.61,Bullish (Uptrend),-16.82,354.05,387.05
-VIKRAMSOLR,Capital Goods,147.08,59.71,16.78,Bullish (Uptrend),-16.43,143.0,149.5
-VOLTAMP,Capital Goods,9620.5,44.33,27.0,Bearish (Downtrend),-13.88,9525.0,9746.0
-WAAREEENER,Capital Goods,2326.0,41.52,11.66,Bearish (Downtrend),-13.24,2323.8,2560.7
-WAAREERTL,Capital Goods,729.15,47.84,21.3,Bullish (Uptrend),-18.7,722.0,771.7
-WELCORP,Capital Goods,2335.0,51.04,18.07,Bearish (Downtrend),-11.67,2330.1,2348.9
-AFCONS,Capital Goods,222.03,48.04,24.83,Bullish (Uptrend),-25.28,216.28,232.32
-CEIGALL,Capital Goods,376.65,46.68,17.37,Bearish (Downtrend),6.16,365.9,379.95
-CEMPRO,Capital Goods,1281.6,44.36,25.05,Bearish (Downtrend),-0.1,1274.6,1285.8
-DBL,Capital Goods,388.2,45.71,9.16,Bearish (Downtrend),-4.78,388.05,407.65
-ENGINERSIN,Capital Goods,299.05,51.53,23.29,Bullish (Uptrend),3.67,287.0,304.95
-GRINFRA,Capital Goods,733.5,37.68,19.68,Bearish (Downtrend),-20.0,730.0,809.8
-HCC,Capital Goods,15.74,35.53,32.39,Bearish (Downtrend),-35.73,15.7,16.69
-IRB,Capital Goods,16.77,41.49,16.01,Bearish (Downtrend),-16.45,16.75,18.22
-IRCON,Capital Goods,107.57,49.36,17.32,Bullish (Uptrend),-12.78,107.54,111.68
-ISGEC,Capital Goods,970.1,48.78,28.66,Bearish (Downtrend),21.54,961.35,972.0
-KPIL,Capital Goods,1313.3,42.49,7.71,Bearish (Downtrend),-9.86,1303.3,1315.0
-KEC,Capital Goods,283.75,28.01,32.11,Bearish (Downtrend),-35.07,281.15,353.7
-LT,Capital Goods,4110.7,54.67,41.01,Bullish (Uptrend),0.17,3996.1,4114.0
-NBCC,Capital Goods,74.0,41.28,18.76,Bearish (Downtrend),-16.26,73.9,77.85
-NCC,Capital Goods,124.42,42.79,14.47,Bearish (Downtrend),-18.16,121.74,129.5
-POWERMECH,Capital Goods,2527.2,68.03,17.84,Bullish (Uptrend),-1.25,2525.0,2528.0
-RVNL,Capital Goods,185.9,43.63,12.2,Bearish (Downtrend),-13.9,184.61,201.99
-RITES,Capital Goods,185.23,38.77,12.04,Bearish (Downtrend),-17.51,185.1,205.9
-TECHNOE,Capital Goods,976.7,59.8,22.94,Bullish (Uptrend),-3.08,975.5,988.2
-WELENT,Capital Goods,679.75,46.39,21.16,Bullish (Uptrend),-6.77,674.7,700.0
-ACMESOLAR,Power,404.4,45.08,9.69,Bearish (Downtrend),-2.94,403.4,406.5
-ADANIENSOL,Power,1353.0,43.75,22.7,Bearish (Downtrend),-5.21,1348.0,1383.4
-ADANIGREEN,Power,1200.0,31.78,26.1,Bearish (Downtrend),-8.25,1191.0,1205.0
-ADANIPOWER,Power,197.0,43.01,15.66,Bearish (Downtrend),-6.71,196.1,200.0
-CESC,Power,124.55,41.02,14.35,Bearish (Downtrend),-17.3,123.66,135.2
-CLEANMAX,Power,1290.7,53.26,22.21,Bearish (Downtrend),0.19,1265.0,1325.0
-GMRP&UI,Power,86.37,35.0,25.58,Bearish (Downtrend),-7.05,86.31,96.5
-JPPOWER,Power,13.09,39.49,19.95,Bearish (Downtrend),-24.07,13.01,14.61
-JSWENERGY,Power,488.0,44.46,15.14,Bearish (Downtrend),-8.9,481.1,488.1
-JNPR,Power,238.12,42.1,18.17,Bearish (Downtrend),-12.35,233.3,264.72
-KPIGREEN,Power,314.7,51.0,15.12,Bullish (Uptrend),-0.87,301.2,323.65
-NAVA,Power,542.25,51.16,17.47,Bullish (Uptrend),-6.9,541.75,555.45
-NHPC,Power,78.35,55.47,17.76,Bullish (Uptrend),-0.43,77.76,78.44
-NLCINDIA,Power,229.28,43.81,13.95,Bearish (Downtrend),-19.52,223.72,243.0
-NTPC,Power,322.0,50.51,17.31,Bullish (Uptrend),-4.79,321.0,324.3
-NTPCGREEN,Power,80.98,36.59,21.46,Bearish (Downtrend),-12.34,80.67,85.68
-POWERGRID,Power,261.55,47.99,20.08,Bullish (Uptrend),-4.25,260.5,262.5
-RPOWER,Power,17.44,43.28,15.28,Bullish (Uptrend),-24.77,17.14,20.0
-SJVN,Power,54.11,43.64,15.82,Bearish (Downtrend),-19.76,54.06,58.98
-TATAPOWER,Power,323.0,36.0,24.65,Bearish (Downtrend),-10.97,319.1,356.75
-TORNTPOWER,Power,1166.4,41.18,15.05,Bearish (Downtrend),-7.45,1165.0,1260.0
-VEDPOWER,Power,35.22,58.17,25.98,Bullish (Uptrend),-1.99,35.2,35.48
+ACC,Cement,1186.2,40.13,24.94,Bearish (Downtrend),-10.71,1183.8,1208.8
+AMBUJACEM,Cement,367.1,40.58,27.73,Bearish (Downtrend),-13.21,367.0,373.9
+BIRLACORPN,Cement,807.85,46.16,12.53,Bearish (Downtrend),-11.23,805.4,824.0
+DALBHARAT,Cement,1439.8,37.99,16.44,Bearish (Downtrend),-23.16,1435.1,1600.0
+GRASIM,Cement,3075.0,48.87,20.93,Bullish (Uptrend),-11.04,3072.3,3112.3
+INDIACEM,Cement,294.4,36.3,19.84,Bearish (Downtrend),-22.2,293.25,348.6
+JKCEMENT,Cement,5115.0,43.26,17.9,Bearish (Downtrend),-1.65,5100.5,5117.0
+JKLAKSHMI,Cement,537.55,63.71,28.61,Bullish (Uptrend),0.15,527.35,540.0
+JSWCEMENT,Cement,126.29,53.67,35.86,Bullish (Uptrend),-2.19,125.4,126.5
+NUVOCO,Cement,348.95,49.33,26.87,Bullish (Uptrend),1.97,337.85,351.15
+PRSMJOHNSN,Cement,102.7,41.95,22.34,Bearish (Downtrend),-12.37,101.7,103.75
+SHREECEM,Cement,24000.0,43.69,29.23,Bearish (Downtrend),-3.02,23990.0,24140.0
+STARCEMENT,Cement,166.39,40.07,14.68,Bearish (Downtrend),-13.99,166.3,177.23
+RAMCOCEM,Cement,794.1,42.98,34.37,Bearish (Downtrend),-12.49,785.0,827.55
+ULTRACEMCO,Cement,12070.0,48.53,39.14,Bearish (Downtrend),1.58,11984.0,12110.0
+ABB,Capital Goods,7435.0,66.3,19.63,Bullish (Uptrend),-4.53,7306.0,7480.0
+ACE,Capital Goods,1343.3,72.06,43.55,Bullish (Uptrend),18.77,1140.1,1354.85
+AEROFLEX,Capital Goods,488.6,47.27,7.7,Bullish (Uptrend),-14.01,483.1,490.55
+AIAENG,Capital Goods,3172.0,33.68,33.88,Bearish (Downtrend),-28.11,3086.0,3483.2
+AJAXENGG,Capital Goods,597.55,54.86,25.62,Bullish (Uptrend),0.35,588.0,599.7
+APARINDS,Capital Goods,15424.0,55.15,26.29,Bullish (Uptrend),-12.63,14882.0,15600.0
+APLAPOLLO,Capital Goods,1560.0,28.19,34.58,Bearish (Downtrend),-33.78,1342.2,1776.9
+ASTRAL,Capital Goods,1227.2,37.1,23.58,Bearish (Downtrend),-21.84,1215.5,1369.6
+ATLANTAELE,Capital Goods,1381.4,35.12,21.24,Bearish (Downtrend),-29.25,1381.0,1382.8
+AZAD,Capital Goods,2601.2,57.69,18.37,Bullish (Uptrend),-10.99,2575.3,2644.0
+BHEL,Capital Goods,433.95,53.29,10.21,Bullish (Uptrend),-2.86,408.15,435.95
+BALUFORGE,Capital Goods,512.35,49.51,12.33,Bearish (Downtrend),-15.79,502.7,513.4
+BANSALWIRE,Capital Goods,53.09,35.37,9.8,Bearish (Downtrend),-21.35,52.61,53.68
+BEML,Capital Goods,2435.4,72.67,37.32,Bullish (Uptrend),15.46,1913.1,2444.0
+CARBORUNIV,Capital Goods,1016.8,44.4,16.41,Bullish (Uptrend),-9.47,996.0,1023.35
+CGPOWER,Capital Goods,810.0,48.44,20.9,Bearish (Downtrend),-12.09,808.55,819.6
+CUMMINSIND,Capital Goods,4320.0,50.46,16.85,Bullish (Uptrend),-19.47,4316.0,4368.0
+DEEDEV,Capital Goods,505.65,46.9,21.03,Bearish (Downtrend),-25.83,502.55,511.0
+DIACABS,Capital Goods,373.55,55.51,12.62,Bullish (Uptrend),8.52,338.15,374.0
+ELECON,Capital Goods,436.35,46.77,9.07,Bearish (Downtrend),0.37,435.55,441.9
+ELGIEQUIP,Capital Goods,562.0,50.59,14.02,Bullish (Uptrend),-13.24,561.55,567.9
+EMMVEE,Capital Goods,264.75,47.46,14.56,Bearish (Downtrend),-22.83,259.5,269.21
+ESABINDIA,Capital Goods,5290.5,53.3,12.25,Bullish (Uptrend),-16.75,5280.2,5325.0
+FINCABLES,Capital Goods,1174.2,44.35,15.81,Bearish (Downtrend),-5.79,1117.0,1184.8
+FINPIPE,Capital Goods,143.39,47.15,13.54,Bearish (Downtrend),-13.52,141.02,151.65
+UTLSOLAR,Capital Goods,315.2,45.47,23.91,Bearish (Downtrend),-31.81,314.9,328.4
+GVT&D,Capital Goods,4145.0,46.22,10.83,Bearish (Downtrend),-6.61,4115.6,4265.0
+GENUSPOWER,Capital Goods,248.9,32.86,27.48,Bearish (Downtrend),-30.32,248.4,262.85
+GMMPFAUDLR,Capital Goods,1529.9,68.64,24.19,Bullish (Uptrend),38.61,1290.6,1530.5
+GOODLUCK,Capital Goods,498.9,37.08,14.85,Bearish (Downtrend),0.72,497.15,505.33
+GRAPHITE,Capital Goods,818.95,59.29,14.49,Bullish (Uptrend),8.34,756.9,828.5
+GREAVESCOT,Capital Goods,351.55,82.54,55.52,Bullish (Uptrend),76.66,216.8,365.0
+GRINDWELL,Capital Goods,1745.6,36.72,19.54,Bearish (Downtrend),-15.65,1744.2,1871.7
+HBLENGINE,Capital Goods,735.55,40.69,21.86,Bearish (Downtrend),7.05,734.45,737.7
+POWERINDIA,Capital Goods,31250.0,53.17,20.16,Bullish (Uptrend),-7.32,31195.0,31550.0
+HONAUT,Capital Goods,29190.0,38.63,29.05,Bearish (Downtrend),-21.37,29085.0,30700.0
+INGERRAND,Capital Goods,3907.9,47.24,10.19,Bearish (Downtrend),-24.34,3881.3,3950.0
+INOXINDIA,Capital Goods,2319.1,68.04,27.62,Bullish (Uptrend),6.1,1980.0,2320.0
+INOXWIND,Capital Goods,51.21,29.22,38.91,Bearish (Downtrend),-31.82,50.8,68.39
+JINDALSAW,Capital Goods,235.89,37.96,19.42,Bearish (Downtrend),-28.06,234.18,239.0
+JWL,Capital Goods,208.63,51.1,15.94,Bullish (Uptrend),-17.21,201.0,218.79
+JYOTICNC,Capital Goods,1183.5,71.16,25.3,Bullish (Uptrend),19.48,995.55,1196.0
+KANOHAR,Capital Goods,1010.5,49.81,23.91,Bullish (Uptrend),26.9,961.2,1047.8
+KARAMTARA,Capital Goods,389.15,55.82,17.72,Bullish (Uptrend),3.57,346.35,395.35
+KEI,Capital Goods,3716.6,38.87,36.21,Bearish (Downtrend),-32.48,3666.1,4162.7
+KENNAMET,Capital Goods,3498.8,42.12,17.66,Bearish (Downtrend),-29.01,3480.0,3614.9
+KIRLOSBROS,Capital Goods,1589.2,46.04,12.83,Bullish (Uptrend),-18.36,1581.2,1645.0
+KIRLPNU,Capital Goods,647.0,55.82,17.03,Bullish (Uptrend),-17.57,645.95,666.0
+KIRLOSENG,Capital Goods,1713.9,44.88,16.34,Bullish (Uptrend),-25.05,1703.0,1740.8
+KRN,Capital Goods,1031.9,48.5,19.54,Bullish (Uptrend),-37.13,1005.1,1057.6
+KSB,Capital Goods,643.35,40.14,18.49,Bearish (Downtrend),-24.53,641.1,679.1
+KSHINTL,Capital Goods,1126.1,67.28,20.52,Bullish (Uptrend),14.71,975.6,1176.9
+LLOYDSENGG,Capital Goods,81.57,44.38,12.16,Bullish (Uptrend),-5.82,81.48,88.8
+LMW,Capital Goods,17808.0,58.83,18.7,Bullish (Uptrend),-9.56,17469.0,17833.0
+LCL,Capital Goods,467.9,42.02,23.99,Bearish (Downtrend),-17.85,461.0,521.45
+MAHSEAMLES,Capital Goods,486.8,38.36,32.09,Bearish (Downtrend),-31.17,484.5,544.75
+MANINDS,Capital Goods,714.8,42.59,13.97,Bearish (Downtrend),-8.4,705.85,735.0
+MTARTECH,Capital Goods,7012.0,63.59,27.82,Bullish (Uptrend),-2.33,6750.0,7047.5
+OMNI,Capital Goods,590.05,52.17,21.55,Bearish (Downtrend),4.27,582.2,590.1
+POLYCAB,Capital Goods,7309.0,37.25,28.61,Bearish (Downtrend),-21.35,7293.0,7355.0
+POWERICA,Capital Goods,489.7,48.02,27.45,Bearish (Downtrend),-5.35,489.0,498.0
+PRAJIND,Capital Goods,254.61,50.9,29.41,Bullish (Uptrend),-28.25,246.2,262.97
+PREMIERENE,Capital Goods,820.1,41.47,21.59,Bearish (Downtrend),-22.36,813.7,827.7
+QPOWER,Capital Goods,1722.1,66.45,18.54,Bullish (Uptrend),13.94,1400.0,1750.1
+RRKABEL,Capital Goods,1652.5,21.02,44.35,Bearish (Downtrend),-41.54,1652.0,1799.0
+RPEL,Capital Goods,2127.6,71.18,29.87,Bullish (Uptrend),15.52,1723.1,2138.0
+RAMRAT,Capital Goods,508.85,42.99,25.45,Bearish (Downtrend),-9.27,507.0,520.0
+RATNAMANI,Capital Goods,2254.3,36.61,16.87,Bearish (Downtrend),-18.79,2250.0,2395.8
+RHIM,Capital Goods,352.3,48.02,11.88,Bearish (Downtrend),-9.28,352.0,369.35
+SAATVIKGL,Capital Goods,429.65,70.28,33.42,Bullish (Uptrend),-1.39,429.15,429.75
+SCHNEIDER,Capital Goods,1123.9,56.13,26.06,Bullish (Uptrend),-8.27,1122.3,1146.7
+SHAKTIPUMP,Capital Goods,371.6,49.66,25.49,Bullish (Uptrend),-25.7,353.8,414.9
+SHANTIGEAR,Capital Goods,452.6,31.55,13.91,Bearish (Downtrend),-18.95,450.0,453.45
+SBCL,Capital Goods,1242.8,72.24,20.99,Bullish (Uptrend),13.89,1014.3,1284.4
+SIEMENS,Capital Goods,3672.0,53.84,13.85,Bearish (Downtrend),-13.0,3662.1,3718.9
+ENRIN,Capital Goods,3285.0,59.47,23.0,Bullish (Uptrend),0.95,3265.0,3294.4
+SKFINDIA,Capital Goods,1423.9,44.64,12.85,Bearish (Downtrend),-11.43,1420.0,1466.0
+SKFINDUS,Capital Goods,2713.8,63.34,20.79,Bullish (Uptrend),-15.07,2710.0,2715.0
+SKIPPER,Capital Goods,514.8,51.92,13.26,Bullish (Uptrend),-8.53,513.7,523.9
+SETL,Capital Goods,411.05,63.79,18.96,Bullish (Uptrend),5.26,393.0,412.8
+SUPREMEIND,Capital Goods,3160.2,42.69,17.69,Bearish (Downtrend),-14.86,3147.2,3355.1
+SUZLON,Capital Goods,34.85,34.19,31.2,Bearish (Downtrend),-27.71,34.5,39.59
+TARIL,Capital Goods,295.2,44.66,11.64,Bearish (Downtrend),-6.62,295.1,295.9
+TDPOWERSYS,Capital Goods,682.25,54.5,14.33,Bullish (Uptrend),-11.55,680.0,687.0
+TIIL,Capital Goods,2705.3,44.07,19.91,Bullish (Uptrend),-21.43,2688.1,2708.0
+TEGA,Capital Goods,1567.3,40.52,16.19,Bearish (Downtrend),-2.57,1567.2,1665.6
+TEXRAIL,Capital Goods,119.04,55.79,31.83,Bullish (Uptrend),0.38,117.9,119.92
+THERMAX,Capital Goods,2745.7,41.87,35.4,Bullish (Uptrend),-31.2,2744.0,2958.4
+TIMKEN,Capital Goods,2981.7,42.0,20.84,Bearish (Downtrend),-9.24,2974.0,3109.4
+TITAGARH,Capital Goods,730.55,47.46,22.65,Bullish (Uptrend),-15.81,730.1,738.5
+TRANSRAILL,Capital Goods,417.85,40.33,12.11,Bearish (Downtrend),-6.54,416.05,464.55
+TRITURBINE,Capital Goods,459.6,42.6,29.34,Bearish (Downtrend),-23.05,456.7,478.0
+UNIVCABLES,Capital Goods,1081.1,37.72,20.32,Bearish (Downtrend),-37.96,1077.0,1108.8
+USHAMART,Capital Goods,449.35,41.5,19.13,Bearish (Downtrend),-14.78,448.75,450.75
+VESUVIUS,Capital Goods,359.55,42.96,18.13,Bullish (Uptrend),-17.29,354.05,387.05
+VIKRAMSOLR,Capital Goods,145.61,57.4,18.07,Bullish (Uptrend),-18.28,143.0,146.0
+VOLTAMP,Capital Goods,9465.5,40.46,26.3,Bearish (Downtrend),-15.76,9435.5,9581.0
+WAAREEENER,Capital Goods,2344.0,43.72,11.97,Bearish (Downtrend),-13.55,2323.8,2560.7
+WAAREERTL,Capital Goods,721.1,46.44,20.3,Bullish (Uptrend),-19.85,715.5,771.7
+WELCORP,Capital Goods,2391.4,54.98,16.97,Bullish (Uptrend),-9.6,2330.1,2422.0
+AFCONS,Capital Goods,217.81,45.43,24.85,Bullish (Uptrend),-27.97,216.28,232.32
+CEIGALL,Capital Goods,372.65,44.0,17.82,Bearish (Downtrend),5.04,365.9,373.2
+CEMPRO,Capital Goods,1239.4,39.09,24.36,Bearish (Downtrend),-4.08,1232.3,1257.4
+DBL,Capital Goods,383.25,42.25,8.79,Bullish (Uptrend),-7.35,382.15,407.65
+ENGINERSIN,Capital Goods,302.1,53.27,22.42,Bullish (Uptrend),4.85,287.0,304.95
+GRINFRA,Capital Goods,730.3,36.73,20.13,Bearish (Downtrend),-20.8,730.0,809.8
+HCC,Capital Goods,15.67,35.02,32.3,Bearish (Downtrend),-36.47,15.65,16.69
+IRB,Capital Goods,16.7,40.65,15.51,Bearish (Downtrend),-17.3,16.56,18.22
+IRCON,Capital Goods,106.93,48.03,16.6,Bullish (Uptrend),-13.94,106.8,111.68
+ISGEC,Capital Goods,946.2,42.65,27.79,Bearish (Downtrend),17.32,944.1,946.25
+KPIL,Capital Goods,1327.5,47.81,7.3,Bearish (Downtrend),-10.25,1303.3,1329.0
+KEC,Capital Goods,283.75,28.01,32.7,Bearish (Downtrend),-34.79,281.15,353.7
+LT,Capital Goods,4150.0,57.9,39.68,Bullish (Uptrend),-0.12,3996.1,4169.9
+NBCC,Capital Goods,73.8,40.71,19.07,Bearish (Downtrend),-17.54,73.5,77.85
+NCC,Capital Goods,123.86,41.88,13.93,Bearish (Downtrend),-17.47,121.74,129.5
+POWERMECH,Capital Goods,2459.0,57.17,18.14,Bullish (Uptrend),-3.59,2452.6,2484.0
+RVNL,Capital Goods,186.1,43.89,12.33,Bearish (Downtrend),-14.03,184.61,201.99
+RITES,Capital Goods,183.01,35.67,11.94,Bearish (Downtrend),-18.28,182.52,205.9
+TECHNOE,Capital Goods,964.6,56.81,24.16,Bullish (Uptrend),-4.92,963.0,974.2
+WELENT,Capital Goods,684.3,47.71,20.15,Bullish (Uptrend),-12.11,680.0,700.0
+ACMESOLAR,Power,402.15,44.04,9.89,Bearish (Downtrend),-3.39,398.0,406.5
+ADANIENSOL,Power,1335.0,41.19,22.41,Bearish (Downtrend),-8.78,1332.1,1383.4
+ADANIGREEN,Power,1205.0,32.8,27.36,Bearish (Downtrend),-11.39,1203.55,1240.0
+ADANIPOWER,Power,197.76,44.25,15.0,Bearish (Downtrend),-9.15,197.41,200.0
+CESC,Power,125.95,45.23,14.19,Bearish (Downtrend),-18.36,123.66,133.01
+CLEANMAX,Power,1289.3,52.97,21.26,Bearish (Downtrend),-1.85,1265.0,1325.0
+GMRP&UI,Power,88.57,43.22,25.21,Bearish (Downtrend),-7.19,88.12,95.58
+JPPOWER,Power,12.99,37.73,19.71,Bearish (Downtrend),-25.01,12.91,14.61
+JSWENERGY,Power,490.0,45.54,14.92,Bearish (Downtrend),-13.59,489.1,494.3
+JNPR,Power,237.1,41.27,17.95,Bearish (Downtrend),-13.26,233.3,264.72
+KPIGREEN,Power,311.85,49.46,15.1,Bullish (Uptrend),-1.99,301.2,323.65
+NAVA,Power,535.7,48.42,16.75,Bullish (Uptrend),-8.83,535.05,555.45
+NHPC,Power,78.99,57.45,18.06,Bullish (Uptrend),0.05,77.76,79.31
+NLCINDIA,Power,227.57,42.41,13.21,Bearish (Downtrend),-21.76,223.72,244.8
+NTPC,Power,328.75,56.23,17.52,Bullish (Uptrend),-4.75,328.4,329.4
+NTPCGREEN,Power,81.35,39.34,21.31,Bearish (Downtrend),-12.05,81.02,84.76
+POWERGRID,Power,265.3,51.69,19.71,Bullish (Uptrend),-4.93,265.25,267.3
+RPOWER,Power,17.44,43.28,14.44,Bullish (Uptrend),-25.27,17.14,20.0
+SJVN,Power,54.4,45.19,15.02,Bearish (Downtrend),-19.26,54.06,58.98
+TATAPOWER,Power,329.0,42.56,24.88,Bearish (Downtrend),-13.98,327.5,356.75
+TORNTPOWER,Power,1171.3,42.77,14.94,Bearish (Downtrend),-10.58,1165.0,1260.0
+VEDPOWER,Power,35.02,56.5,26.42,Bullish (Uptrend),-3.5,34.91,35.1

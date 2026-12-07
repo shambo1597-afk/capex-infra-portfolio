@@ -1,10 +1,10 @@
 field,value
-as_of,2026-12-04
+as_of,2026-12-07
 contract,NIFTY 2026-12-29 22000 PE
 lots_held,8.0
 lots_needed,7.57
-hedge_ratio,1.437
-stocks_inr,8803839
-nifty_spot,25698.9
+hedge_ratio,1.431
+stocks_inr,8917224
+nifty_spot,25921.2
 band_lots,1.0
 status,in band
