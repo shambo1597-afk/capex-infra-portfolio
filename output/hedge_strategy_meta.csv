@@ -8,11 +8,11 @@ At-the-money implied volatility (%),20.58
 "Risk-free (91-day T-bill, %)",6.1081
 "Nifty drift in the simulation (CAPM market return, % a year)",13.19
 Units per strategy,520
-Stocks valued (Rs),8917224
-Beta on rises (h*),0.917
-Beta on falls (downside),1.431
-R^2 vs Nifty 50,0.217
-Stocks own daily volatility (%),1.662
+Stocks valued (Rs),8845112
+Beta on rises (h*),0.935
+Beta on falls (downside),1.436
+R^2 vs Nifty 50,0.219
+Stocks own daily volatility (%),1.678
 Expected-cost budget (% of portfolio),0.3
 Minimum CVaR cut to count as cover (% of portfolio),1.0
 "P(Nifty below 25,900 on 29-Oct)",47.2

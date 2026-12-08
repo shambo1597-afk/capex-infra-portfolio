@@ -20,3 +20,5 @@ date,instrument,action,quantity,price,note
 2026-11-25,ACE,BUY,334,1190.35,top-up with WELCORP's proceeds (no reserve stock qualified)
 2026-11-25,RPEL,BUY,29,1906.2,top-up with WELCORP's proceeds (no reserve stock qualified)
 2026-11-25,SBCL,BUY,262,936.6,top-up with WELCORP's proceeds (no reserve stock qualified)
+2026-12-08,RAMRAT,SELL,2456,495.85,stop-loss exit (stop 496.60)
+2026-12-08,QPOWER,BUY,693,1754.9,replaces RAMRAT (reserve rank #9)

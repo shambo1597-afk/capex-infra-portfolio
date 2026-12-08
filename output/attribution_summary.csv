@@ -1,10 +1,10 @@
 as_of,item,inr,note,pct_of_capital
-2026-12-07,Portfolio P&L,-616053.0,"stocks + puts + cash, from the ledger",-6.16
-2026-12-07,Same Rs 1 crore in the Nifty 500 TRI,912228.0,the benchmark,9.12
-2026-12-07,Gap vs the Nifty 500,-1528281.0,= the four effects below,-15.28
-2026-12-07,1. Market exposure,113030.0,market part of the stocks minus the benchmark: beta above or below 1 and the money held outside stocks,1.13
-2026-12-07,2. Stock selection,-1460037.0,the stocks' own moves beyond what their beta explains (the picks and the capex theme),-14.6
-2026-12-07,2a. of which the capex theme,-1489377.0,"the capex universe's own move (equal weight, net of its beta 1.22 x the Nifty 500)",-14.89
-2026-12-07,2b. of which our picks within the theme,29339.0,our stocks against the average capex stock,0.29
-2026-12-07,3. Hedge (Nifty puts),-183352.0,"premium paid and received, puts marked at settlement",-1.83
-2026-12-07,4. Cash,2080.0,interest on the cash (liquid ETF / overnight rate),0.02
+2026-12-08,Portfolio P&L,-686201.0,"stocks + puts + cash, from the ledger",-6.86
+2026-12-08,Same Rs 1 crore in the Nifty 500 TRI,935045.0,the benchmark,9.35
+2026-12-08,Gap vs the Nifty 500,-1621246.0,= the four effects below,-16.21
+2026-12-08,1. Market exposure,114823.0,market part of the stocks minus the benchmark: beta above or below 1 and the money held outside stocks,1.15
+2026-12-08,2. Stock selection,-1555096.0,the stocks' own moves beyond what their beta explains (the picks and the capex theme),-15.55
+2026-12-08,2a. of which the capex theme,-1458263.0,"the capex universe's own move (equal weight, net of its beta 1.22 x the Nifty 500)",-14.58
+2026-12-08,2b. of which our picks within the theme,-96833.0,our stocks against the average capex stock,-0.97
+2026-12-08,3. Hedge (Nifty puts),-183352.0,"premium paid and received, puts marked at settlement",-1.83
+2026-12-08,4. Cash,2382.0,interest on the cash (liquid ETF / overnight rate),0.02
