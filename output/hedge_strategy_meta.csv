@@ -1,22 +1,22 @@
 metric,value
-Prices as of,2026-12-07
+Prices as of,2026-12-09
 Horizon (professor exits),2026-10-29
 Sessions to the horizon,1
-Option expiry used,2026-12-08
-Nifty 50 spot,25921.2
-At-the-money implied volatility (%),20.58
-"Risk-free (91-day T-bill, %)",6.1081
-"Nifty drift in the simulation (CAPM market return, % a year)",13.19
+Option expiry used,2026-12-15
+Nifty 50 spot,25963.35
+At-the-money implied volatility (%),13.76
+"Risk-free (91-day T-bill, %)",6.1449
+"Nifty drift in the simulation (CAPM market return, % a year)",13.22
 Units per strategy,520
-Stocks valued (Rs),8845112
-Beta on rises (h*),0.935
-Beta on falls (downside),1.436
-R^2 vs Nifty 50,0.219
-Stocks own daily volatility (%),1.678
+Stocks valued (Rs),8861513
+Beta on rises (h*),0.937
+Beta on falls (downside),1.43
+R^2 vs Nifty 50,0.22
+Stocks own daily volatility (%),1.675
 Expected-cost budget (% of portfolio),0.3
 Minimum CVaR cut to count as cover (% of portfolio),1.0
-"P(Nifty below 25,900 on 29-Oct)",47.2
-"P(Nifty below 25,400 on 29-Oct)",3.0
-"P(Nifty below 25,150 on 29-Oct)",0.3
-"P(Nifty below 24,650 on 29-Oct)",0.0
+"P(Nifty below 25,950 on 29-Oct)",47.3
+"P(Nifty below 25,450 on 29-Oct)",0.3
+"P(Nifty below 25,200 on 29-Oct)",0.0
+"P(Nifty below 24,700 on 29-Oct)",0.0
 "P(Nifty below 22,000 on 29-Oct)",0.0

@@ -1,13 +1,13 @@
 benchmark,days,beta,r_squared,benchmark_return_pct
-Our capex universe (equal weight),245,1.19,0.714,16.9
-Nifty Smallcap 500,212,1.29,0.655,17.8
-Nifty Capital Goods,120,1.1,0.548,-5.9
-Nifty500 Momentum 50,245,1.08,0.516,5.2
-Nifty500 Multicap Infrastructure 50:30:20,245,1.23,0.466,3.1
-Nifty Energy,245,1.17,0.44,7.2
-Nifty India Manufacturing,245,1.18,0.438,8.9
-Nifty 500,245,1.23,0.394,3.3
-Nifty Infrastructure,245,1.03,0.321,0.3
-Nifty Cement,197,0.64,0.231,-14.2
-Nifty Metal,245,0.59,0.222,18.7
-Nifty Power,120,0.7,0.173,-12.3
+Our capex universe (equal weight),245,1.19,0.714,17.6
+Nifty Smallcap 500,213,1.29,0.654,18.2
+Nifty Capital Goods,121,1.1,0.548,-6.2
+Nifty500 Momentum 50,245,1.08,0.516,6.1
+Nifty500 Multicap Infrastructure 50:30:20,245,1.23,0.466,3.4
+Nifty Energy,245,1.17,0.44,6.7
+Nifty India Manufacturing,245,1.18,0.438,8.7
+Nifty 500,245,1.23,0.394,3.8
+Nifty Infrastructure,245,1.03,0.32,0.3
+Nifty Cement,198,0.64,0.231,-14.8
+Nifty Metal,245,0.59,0.223,17.5
+Nifty Power,121,0.7,0.173,-12.8
