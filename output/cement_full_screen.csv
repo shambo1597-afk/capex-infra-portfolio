@@ -1,16 +1,16 @@
 symbol,company_name,index,price_sessions,current_price,passed_technical_screen,technical_fail_reason,rs_score,adx,plus_di,minus_di,trend_direction,rsi,fundamentals_as_of,fundamentals_status,pledged_as_of,market_cap,pass_market_cap,roce,pass_roce,opm,pass_opm,operating_cash_flow,pass_operating_cash_flow,debt_to_equity,pass_debt_to_equity,pledged_pct,pass_pledged_pct,passed_fundamental_screen,failed_criteria,passes_both_screens
-ACC,ACC,Screener: Cement & Cement Products,247,1175.6,False,RS <= +2 pp; trend Bearish,-11.47,21.12,18.56,22.91,Bearish (Downtrend),38.93,,,,,,,,,,,,,,,,,,False
-AMBUJACEM,Ambuja Cements,Screener: Cement & Cement Products,247,363.8,False,RS <= +2 pp; trend Bearish,-12.86,23.54,17.48,21.11,Bearish (Downtrend),39.92,,,,,,,,,,,,,,,,,,False
-BIRLACORPN,Birla Corpn.,Screener: Cement & Cement Products,247,806.15,False,RS <= +2 pp; trend Bearish,-11.27,11.24,16.44,16.88,Bearish (Downtrend),45.61,,,,,,,,,,,,,,,,,,False
-DALBHARAT,Dalmia BharatLtd,Screener: Cement & Cement Products,247,1400.0,False,RS <= +2 pp; trend Bearish,-22.44,18.76,14.34,27.46,Bearish (Downtrend),33.12,,,,,,,,,,,,,,,,,,False
-GRASIM,Grasim Inds,Screener: Cement & Cement Products,247,3171.1,False,RS <= +2 pp,-8.1,20.58,29.25,16.12,Bullish (Uptrend),56.3,,,,,,,,,,,,,,,,,,False
-INDIACEM,India Cements,Screener: Cement & Cement Products,247,286.0,False,RS <= +2 pp; trend Bearish,-23.81,22.13,13.48,26.61,Bearish (Downtrend),32.92,,,,,,,,,,,,,,,,,,False
-JKCEMENT,J K Cements,Screener: Cement & Cement Products,247,5078.5,False,RS <= +2 pp; trend Bearish,-3.5,19.04,14.53,24.49,Bearish (Downtrend),42.06,,,,,,,,,,,,,,,,,,False
-JKLAKSHMI,JK Lakshmi Cem.,Screener: Cement & Cement Products,247,544.25,True,,3.19,30.85,25.3,10.52,Bullish (Uptrend),65.74,2026-09-26,OK,Screener 2026-09-26,6335.71,True,12.0,True,13.68,True,1082.35,True,0.67,True,0.0,True,True,,True
-JSWCEMENT,JSW Cement,Screener: Cement & Cement Products,247,124.35,False,RS <= +2 pp,-2.04,36.79,26.09,13.81,Bullish (Uptrend),49.09,,,,,,,,,,,,,,,,,,False
-NUVOCO,Nuvoco Vistas,Screener: Cement & Cement Products,247,354.2,False,RS <= +2 pp,-1.49,26.0,21.85,12.82,Bullish (Uptrend),52.97,,,,,,,,,,,,,,,,,,False
-PRSMJOHNSN,Prism Johnson,Screener: Cement & Cement Products,247,101.47,False,RS <= +2 pp; trend Bearish,-13.7,19.24,15.23,20.32,Bearish (Downtrend),40.27,,,,,,,,,,,,,,,,,,False
-SHREECEM,Shree Cement,Screener: Cement & Cement Products,247,23845.0,False,RS <= +2 pp; trend Bearish,-2.07,26.05,18.24,25.44,Bearish (Downtrend),42.13,,,,,,,,,,,,,,,,,,False
-STARCEMENT,Star Cement,Screener: Cement & Cement Products,247,164.84,False,RS <= +2 pp; trend Bearish,-19.33,16.23,16.63,28.11,Bearish (Downtrend),38.78,,,,,,,,,,,,,,,,,,False
-RAMCOCEM,The Ramco Cement,Screener: Cement & Cement Products,247,770.65,False,RS <= +2 pp; trend Bearish,-15.7,37.67,12.47,41.33,Bearish (Downtrend),36.15,,,,,,,,,,,,,,,,,,False
-ULTRACEMCO,UltraTech Cem.,Screener: Cement & Cement Products,247,12215.0,True,,5.18,31.61,20.85,20.51,Bullish (Uptrend),51.15,2026-09-26,OK,Screener 2026-09-26,328714.62,True,12.66,True,19.17,True,15315.86,True,0.31,True,0.0,True,True,,True
+ACC,ACC,Screener: Cement & Cement Products,247,1185.9,False,RS <= +2 pp; trend Bearish,-10.94,20.65,17.33,23.24,Bearish (Downtrend),42.41,,,,,,,,,,,,,,,,,,False
+AMBUJACEM,Ambuja Cements,Screener: Cement & Cement Products,247,366.15,False,RS <= +2 pp; trend Bearish,-12.92,22.77,16.7,21.61,Bearish (Downtrend),41.93,,,,,,,,,,,,,,,,,,False
+BIRLACORPN,Birla Corpn.,Screener: Cement & Cement Products,247,828.8,False,RS <= +2 pp,-7.84,10.75,16.37,14.99,Bullish (Uptrend),54.67,,,,,,,,,,,,,,,,,,False
+DALBHARAT,Dalmia BharatLtd,Screener: Cement & Cement Products,247,1400.0,False,RS <= +2 pp; trend Bearish,-22.52,20.05,13.48,29.19,Bearish (Downtrend),33.12,,,,,,,,,,,,,,,,,,False
+GRASIM,Grasim Inds,Screener: Cement & Cement Products,247,3156.3,False,RS <= +2 pp,-9.4,21.18,27.82,15.33,Bullish (Uptrend),54.87,,,,,,,,,,,,,,,,,,False
+INDIACEM,India Cements,Screener: Cement & Cement Products,247,283.6,False,RS <= +2 pp; trend Bearish,-24.61,23.19,13.02,28.24,Bearish (Downtrend),31.9,,,,,,,,,,,,,,,,,,False
+JKCEMENT,J K Cements,Screener: Cement & Cement Products,247,5031.5,False,RS <= +2 pp; trend Bearish,-4.03,19.82,13.85,25.76,Bearish (Downtrend),40.07,,,,,,,,,,,,,,,,,,False
+JKLAKSHMI,JK Lakshmi Cem.,Screener: Cement & Cement Products,247,544.85,True,,4.39,31.6,24.44,10.16,Bullish (Uptrend),65.99,2026-09-26,OK,Screener 2026-09-26,6335.71,True,12.0,True,13.68,True,1082.35,True,0.67,True,0.0,True,True,,True
+JSWCEMENT,JSW Cement,Screener: Cement & Cement Products,247,124.65,False,RS <= +2 pp,-2.36,35.98,24.76,14.72,Bullish (Uptrend),49.69,,,,,,,,,,,,,,,,,,False
+NUVOCO,Nuvoco Vistas,Screener: Cement & Cement Products,247,362.65,False,RS <= +2 pp,1.86,26.62,24.02,11.67,Bullish (Uptrend),58.63,,,,,,,,,,,,,,,,,,False
+PRSMJOHNSN,Prism Johnson,Screener: Cement & Cement Products,247,101.06,False,RS <= +2 pp; trend Bearish,-14.84,18.97,14.73,20.1,Bearish (Downtrend),39.34,,,,,,,,,,,,,,,,,,False
+SHREECEM,Shree Cement,Screener: Cement & Cement Products,247,24130.0,False,RS <= +2 pp; trend Bearish,-0.66,24.99,18.88,23.64,Bearish (Downtrend),46.29,,,,,,,,,,,,,,,,,,False
+STARCEMENT,Star Cement,Screener: Cement & Cement Products,247,162.01,False,RS <= +2 pp; trend Bearish,-21.7,17.13,15.67,28.42,Bearish (Downtrend),35.2,,,,,,,,,,,,,,,,,,False
+RAMCOCEM,The Ramco Cement,Screener: Cement & Cement Products,247,784.0,False,RS <= +2 pp; trend Bearish,-14.89,38.45,13.23,38.25,Bearish (Downtrend),42.36,,,,,,,,,,,,,,,,,,False
+ULTRACEMCO,UltraTech Cem.,Screener: Cement & Cement Products,247,12200.0,False,trend Bearish,5.97,29.6,19.56,21.0,Bearish (Downtrend),50.81,,,,,,,,,,,,,,,,,,False

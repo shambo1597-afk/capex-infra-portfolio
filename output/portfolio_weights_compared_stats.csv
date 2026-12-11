@@ -1,5 +1,5 @@
 portfolio,volatility_pct,mean_return_pct,sharpe,effective_n_stocks,largest_weight_pct,stocks_above_1pct
-Our portfolio (equal risk contribution),29.89,85.58,2.69,6.9,15.0,7
-GMVP (long-only),26.85,68.49,2.35,4.2,32.3,6
-GMVP (5-15% limits),29.78,85.41,2.69,6.9,15.0,7
-Tangency (max Sharpe),31.68,100.79,3.01,4.5,29.2,5
+Our portfolio (equal risk contribution),29.88,84.99,2.67,6.9,15.0,7
+GMVP (long-only),26.82,67.31,2.31,4.2,32.6,6
+GMVP (5-15% limits),29.78,84.83,2.67,6.9,15.0,7
+Tangency (max Sharpe),31.92,100.75,2.99,4.6,26.9,5
