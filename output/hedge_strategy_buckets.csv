@@ -1,61 +1,61 @@
 strategy,nifty_move,probability_pct,mean_portfolio_pnl_inr
 Keep the puts held (NIFTY 2026-12-29 22000 PE),below -6%,0.0,
-Keep the puts held (NIFTY 2026-12-29 22000 PE),-6% to -3%,0.0,
-Keep the puts held (NIFTY 2026-12-29 22000 PE),-3% to -1%,5.4,-101824.0
-Keep the puts held (NIFTY 2026-12-29 22000 PE),-1% to +1%,88.0,42352.0
-Keep the puts held (NIFTY 2026-12-29 22000 PE),+1% to +3%,6.6,150925.0
-Keep the puts held (NIFTY 2026-12-29 22000 PE),above +3%,0.0,
+Keep the puts held (NIFTY 2026-12-29 22000 PE),-6% to -3%,0.6,-322647.0
+Keep the puts held (NIFTY 2026-12-29 22000 PE),-3% to -1%,19.5,-112911.0
+Keep the puts held (NIFTY 2026-12-29 22000 PE),-1% to +1%,58.2,56335.0
+Keep the puts held (NIFTY 2026-12-29 22000 PE),+1% to +3%,20.8,189094.0
+Keep the puts held (NIFTY 2026-12-29 22000 PE),above +3%,0.8,317374.0
 No hedge: sell the puts held,below -6%,0.0,
-No hedge: sell the puts held,-6% to -3%,0.0,
-No hedge: sell the puts held,-3% to -1%,5.4,-166223.0
-No hedge: sell the puts held,-1% to +1%,88.0,-8943.0
-No hedge: sell the puts held,+1% to +3%,6.6,110459.0
-No hedge: sell the puts held,above +3%,0.0,
-Switch to a protective put 25900,below -6%,0.0,
-Switch to a protective put 25900,-6% to -3%,0.0,
-Switch to a protective put 25900,-3% to -1%,5.4,38539.0
-Switch to a protective put 25900,-1% to +1%,88.0,115452.0
-Switch to a protective put 25900,+1% to +3%,6.6,172401.0
-Switch to a protective put 25900,above +3%,0.0,
+No hedge: sell the puts held,-6% to -3%,0.6,-440045.0
+No hedge: sell the puts held,-3% to -1%,19.5,-202898.0
+No hedge: sell the puts held,-1% to +1%,58.2,-13394.0
+No hedge: sell the puts held,+1% to +3%,20.8,135795.0
+No hedge: sell the puts held,above +3%,0.8,277964.0
+Switch to a protective put 25950,below -6%,0.0,
+Switch to a protective put 25950,-6% to -3%,0.6,140919.0
+Switch to a protective put 25950,-3% to -1%,19.5,243889.0
+Switch to a protective put 25950,-1% to +1%,58.2,326790.0
+Switch to a protective put 25950,+1% to +3%,20.8,384386.0
+Switch to a protective put 25950,above +3%,0.8,445254.0
 Switch to a protective put 25400,below -6%,0.0,
-Switch to a protective put 25400,-6% to -3%,0.0,
-Switch to a protective put 25400,-3% to -1%,5.4,3890.0
-Switch to a protective put 25400,-1% to +1%,88.0,105822.0
-Switch to a protective put 25400,+1% to +3%,6.6,183456.0
-Switch to a protective put 25400,above +3%,0.0,
+Switch to a protective put 25400,-6% to -3%,0.6,-1845.0
+Switch to a protective put 25400,-3% to -1%,19.5,124796.0
+Switch to a protective put 25400,-1% to +1%,58.2,231086.0
+Switch to a protective put 25400,+1% to +3%,20.8,312798.0
+Switch to a protective put 25400,above +3%,0.8,399096.0
 Switch to a protective put 25150,below -6%,0.0,
-Switch to a protective put 25150,-6% to -3%,0.0,
-Switch to a protective put 25150,-3% to -1%,5.4,-6756.0
-Switch to a protective put 25150,-1% to +1%,88.0,102672.0
-Switch to a protective put 25150,+1% to +3%,6.6,185453.0
-Switch to a protective put 25150,above +3%,0.0,
-Switch to a bear put spread 25900/25150,below -6%,0.0,
-Switch to a bear put spread 25900/25150,-6% to -3%,0.0,
-Switch to a bear put spread 25900/25150,-3% to -1%,5.4,-120929.0
-Switch to a bear put spread 25900/25150,-1% to +1%,88.0,3837.0
-Switch to a bear put spread 25900/25150,+1% to +3%,6.6,97407.0
-Switch to a bear put spread 25900/25150,above +3%,0.0,
-Switch to a bear put spread 25900/24650,below -6%,0.0,
-Switch to a bear put spread 25900/24650,-6% to -3%,0.0,
-Switch to a bear put spread 25900/24650,-3% to -1%,5.4,-129774.0
-Switch to a bear put spread 25900/24650,-1% to +1%,88.0,-12205.0
-Switch to a bear put spread 25900/24650,+1% to +3%,6.6,77525.0
-Switch to a bear put spread 25900/24650,above +3%,0.0,
+Switch to a protective put 25150,-6% to -3%,0.6,20553.0
+Switch to a protective put 25150,-3% to -1%,19.5,157045.0
+Switch to a protective put 25150,-1% to +1%,58.2,268719.0
+Switch to a protective put 25150,+1% to +3%,20.8,352583.0
+Switch to a protective put 25150,above +3%,0.8,438027.0
+Switch to a bear put spread 25950/25150,below -6%,0.0,
+Switch to a bear put spread 25950/25150,-6% to -3%,0.6,-319680.0
+Switch to a bear put spread 25950/25150,-3% to -1%,19.5,-116054.0
+Switch to a bear put spread 25950/25150,-1% to +1%,58.2,44677.0
+Switch to a bear put spread 25950/25150,+1% to +3%,20.8,167599.0
+Switch to a bear put spread 25950/25150,above +3%,0.8,285191.0
+Switch to a bear put spread 25950/24650,below -6%,0.0,
+Switch to a bear put spread 25950/24650,-6% to -3%,0.6,-418946.0
+Switch to a bear put spread 25950/24650,-3% to -1%,19.5,-226555.0
+Switch to a bear put spread 25950/24650,-1% to +1%,58.2,-71120.0
+Switch to a bear put spread 25950/24650,+1% to +3%,20.8,50848.0
+Switch to a bear put spread 25950/24650,above +3%,0.8,171734.0
 Switch to a bear put spread 25400/24650,below -6%,0.0,
-Switch to a bear put spread 25400/24650,-6% to -3%,0.0,
-Switch to a bear put spread 25400/24650,-3% to -1%,5.4,-164422.0
-Switch to a bear put spread 25400/24650,-1% to +1%,88.0,-21835.0
-Switch to a bear put spread 25400/24650,+1% to +3%,6.6,88580.0
-Switch to a bear put spread 25400/24650,above +3%,0.0,
-"Switch to a collar: long put 25400, short call 26450",below -6%,0.0,
-"Switch to a collar: long put 25400, short call 26450",-6% to -3%,0.0,
-"Switch to a collar: long put 25400, short call 26450",-3% to -1%,5.4,-105673.0
-"Switch to a collar: long put 25400, short call 26450",-1% to +1%,88.0,-66078.0
-"Switch to a collar: long put 25400, short call 26450",+1% to +3%,6.6,-66256.0
-"Switch to a collar: long put 25400, short call 26450",above +3%,0.0,
-Keep the puts held and add a bear put spread 25900/25150,below -6%,0.0,
-Keep the puts held and add a bear put spread 25900/25150,-6% to -3%,0.0,
-Keep the puts held and add a bear put spread 25900/25150,-3% to -1%,5.4,-56530.0
-Keep the puts held and add a bear put spread 25900/25150,-1% to +1%,88.0,55132.0
-Keep the puts held and add a bear put spread 25900/25150,+1% to +3%,6.6,137872.0
-Keep the puts held and add a bear put spread 25900/25150,above +3%,0.0,
+Switch to a bear put spread 25400/24650,-6% to -3%,0.6,-561710.0
+Switch to a bear put spread 25400/24650,-3% to -1%,19.5,-345648.0
+Switch to a bear put spread 25400/24650,-1% to +1%,58.2,-166823.0
+Switch to a bear put spread 25400/24650,+1% to +3%,20.8,-20741.0
+Switch to a bear put spread 25400/24650,above +3%,0.8,125576.0
+"Switch to a collar: long put 25400, short call 26550",below -6%,0.0,
+"Switch to a collar: long put 25400, short call 26550",-6% to -3%,0.6,-186766.0
+"Switch to a collar: long put 25400, short call 26550",-3% to -1%,19.5,-137765.0
+"Switch to a collar: long put 25400, short call 26550",-1% to +1%,58.2,-120001.0
+"Switch to a collar: long put 25400, short call 26550",+1% to +3%,20.8,-144588.0
+"Switch to a collar: long put 25400, short call 26550",above +3%,0.8,-192683.0
+Keep the puts held and add a bear put spread 25950/25150,below -6%,0.0,
+Keep the puts held and add a bear put spread 25950/25150,-6% to -3%,0.6,-202281.0
+Keep the puts held and add a bear put spread 25950/25150,-3% to -1%,19.5,-26067.0
+Keep the puts held and add a bear put spread 25950/25150,-1% to +1%,58.2,114406.0
+Keep the puts held and add a bear put spread 25950/25150,+1% to +3%,20.8,220898.0
+Keep the puts held and add a bear put spread 25950/25150,above +3%,0.8,324601.0
