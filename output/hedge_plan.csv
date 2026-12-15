@@ -1,25 +1,25 @@
 metric,value,note
-Prices as of,2026-12-14,NSE F&O bhavcopy
-Portfolio value hedged (Rs),8780453,stocks at the latest close (97% sleeve)
-Nifty 50 spot,25931.5,
+Prices as of,2026-12-15,NSE F&O bhavcopy
+Portfolio value hedged (Rs),8668759,stocks at the latest close (97% sleeve)
+Nifty 50 spot,25900.6,
 Nifty lot size,65,NSE contract specification
-Regression sessions,245,"daily returns, portfolio vs Nifty 50"
+Regression sessions,246,"daily returns, portfolio vs Nifty 50"
 Minimum-variance hedge ratio h*,0.932,"cov(r_p, r_N50) / var(r_N50) = beta vs Nifty 50"
 Hedge effectiveness (R^2),0.219,share of portfolio variance a full futures hedge removes
-Downside beta (Nifty 50 down days),1.42,
+Downside beta (Nifty 50 down days),1.401,
 Tail beta (worst 10% of days),0.838,25 days with Nifty 50 <= -1.15%; s.e. 0.63
-Tail hedge ratio,1.42,"max(downside beta, h*): puts sized on the sell-off beta; the worst-10% beta is too noisy (few days)"
+Tail hedge ratio,1.401,"max(downside beta, h*): puts sized on the sell-off beta; the worst-10% beta is too noisy (few days)"
 Futures: contract,NIFTY FUT 2027-02-23,longest listed expiry; a hedge to 2026-10-29 needs a roll
-Futures: price,26269.2,
-Futures: lots for a full hedge (exact),4.79,h* x value / (futures price x lot)
-Futures: lots for a full hedge (rounded),5,achieved hedge ratio 0.97
-Futures: notional (Rs),8537490,
-"Futures: margin needed (Rs, assumed)",1024499,ASSUMPTION 12% of notional; exceeds the hedge budget
+Futures: price,26360.3,
+Futures: lots for a full hedge (exact),4.72,h* x value / (futures price x lot)
+Futures: lots for a full hedge (rounded),5,achieved hedge ratio 0.99
+Futures: notional (Rs),8567098,
+"Futures: margin needed (Rs, assumed)",1028052,ASSUMPTION 12% of notional; exceeds the hedge budget
 Puts: contract,NIFTY 2026-12-29 22000 PE,held (trade ledger)
 Puts: premium,207.06,average price paid
 Puts: lots,8.0,held; re-sized when a full lot off the need (hedge-ratio drift)
-Puts: lots needed today (exact),7.4,tail hedge ratio x value / (spot x lot)
+Puts: lots needed today (exact),7.21,tail hedge ratio x value / (spot x lot)
 Puts: cost (Rs),107672,paid
-Puts: value today (Rs),1404,NSE settlement price today
-Puts: strike below spot (%),15.16,today
+Puts: value today (Rs),1118,NSE settlement price today
+Puts: strike below spot (%),15.06,today
 Profit trigger,+10%,"portfolio up 10%: roll the puts up to about 5% below the new Nifty level, funded from cash, to lock in part of the gain"
