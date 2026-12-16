@@ -1,14 +1,14 @@
 name,kind,sigma,expected_return
-RPEL,stock,0.514455,0.922476
-SBCL,stock,0.599017,1.130217
-AEROFLEX,stock,0.655211,1.166037
-ACMESOLAR,stock,0.394680,0.658104
-QPOWER,stock,0.561329,1.034137
-ACE,stock,0.357169,0.358872
-GOODLUCK,stock,0.463371,0.446114
-Our portfolio,portfolio,0.298927,0.800746
-Nifty 500 TRI (market),market,0.151949,0.040819
-Tangency (max Sharpe of the invested stocks),tangency,0.316230,0.945175
-GMVP (long-only),gmvp,0.267285,0.619273
-GMVP (5-15% limits),gmvp_bounded,0.297873,0.799092
-Risk-free (1D rate),risk_free,0.000000,0.052953
+RPEL,stock,0.517653,0.874793
+SBCL,stock,0.598357,1.154883
+AEROFLEX,stock,0.654989,1.175720
+ACMESOLAR,stock,0.394717,0.653650
+QPOWER,stock,0.560619,1.055220
+ACE,stock,0.356534,0.374358
+GOODLUCK,stock,0.462342,0.470128
+Our portfolio,portfolio,0.298581,0.807145
+Nifty 500 TRI (market),market,0.152035,0.039086
+Tangency (max Sharpe of the invested stocks),tangency,0.318548,0.955867
+GMVP (long-only),gmvp,0.266820,0.627925
+GMVP (5-15% limits),gmvp_bounded,0.297523,0.805027
+Risk-free (1D rate),risk_free,0.000000,0.052972

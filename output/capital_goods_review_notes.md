@@ -1,8 +1,8 @@
 # Nifty Capital Goods review table: notes
 
 `capital_goods_full_review_table.csv` lists every Nifty Capital Goods constituent (120 rows,
-none excluded), with live fundamentals and technicals as of 15-Dec-2026 (price window
-15-Dec-2025 to 15-Dec-2026). It is sorted by `fundamentals_passed_count` (descending),
+none excluded), with live fundamentals and technicals as of 16-Dec-2026 (price window
+16-Dec-2025 to 16-Dec-2026). It is sorted by `fundamentals_passed_count` (descending),
 then `sector_rank` (ascending).
 
 ## Two relative strength measures

@@ -1,9 +1,9 @@
 term,coef,t
-alpha (annualised %),74.24,4.37
-market,1.047,15.02
-capex,0.956,5.57
-size,0.501,2.19
+alpha (annualised %),73.06,4.31
+market,1.051,15.11
+capex,0.954,5.55
+size,0.502,2.19
 momentum,0.206,1.72
 R^2,0.729,
-days,217.0,
+days,218.0,
 "corr(capex, size)",0.87,
