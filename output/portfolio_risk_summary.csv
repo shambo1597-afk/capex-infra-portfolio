@@ -1,8 +1,8 @@
 symbol,sector,current_price,annualized_volatility_pct,historical_expected_return_pct,weight_pct,risk_contribution_pct,shares,invested_inr,atr_14,atr_pct,stop_loss_price,stop_loss_pct_below_current,stop_loss_method
-RPEL,Capital Goods,1983.0,51.44,84.52,14.33,16.46,671,1330593.0,84.04,4.24,1778.53,10.31,trailed
-SBCL,Capital Goods,1171.3,59.79,111.72,14.51,16.46,1367,1601167.1,57.17,4.88,970.49,17.14,trailed
-AEROFLEX,Capital Goods,460.85,65.55,111.14,11.16,16.46,1743,803261.55,21.19,4.6,431.44,6.38,trailed
-ACMESOLAR,Power,405.3,39.29,63.0,15.0,9.16,3322,1346406.6,12.52,3.09,361.27,10.86,trailed
-QPOWER,Capital Goods,1631.8,55.84,96.15,15.0,15.62,693,1130837.4,76.5,4.69,1372.7,15.88,trailed
-ACE,Capital Goods,1321.8,35.65,35.8,15.0,11.55,1076,1422256.8,38.88,2.94,1143.05,13.52,trailed
-GOODLUCK,Capital Goods,512.0,46.3,44.59,15.0,14.28,1820,931840.0,17.3,3.38,437.56,14.54,trailed
+RPEL,Capital Goods,1943.5,51.48,83.26,14.39,16.45,671,1304088.5,85.53,4.4,1778.53,8.49,trailed
+SBCL,Capital Goods,1188.3,59.73,115.6,14.5,16.45,1367,1624406.1,57.78,4.86,970.49,18.33,trailed
+AEROFLEX,Capital Goods,475.45,65.58,115.9,11.11,16.45,1743,828709.35,21.19,4.46,431.44,9.26,trailed
+ACMESOLAR,Power,407.8,39.29,63.48,15.0,9.22,3322,1354711.6,12.45,3.05,361.27,11.41,trailed
+QPOWER,Capital Goods,1732.1,56.06,104.97,15.0,15.69,693,1200345.3,79.61,4.6,1372.7,20.75,trailed
+ACE,Capital Goods,1342.6,35.61,39.51,15.0,11.52,1076,1444637.6,38.63,2.88,1149.46,14.39,atr
+GOODLUCK,Capital Goods,516.5,46.2,48.51,15.0,14.24,1820,940030.0,17.01,3.29,437.56,15.28,trailed
