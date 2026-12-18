@@ -1,21 +1,21 @@
 metric,value,note
-As of,2026-12-17,
-Nifty 50 spot,25660.25,"NSE F&O file, underlying price"
-Put held,NIFTY 2026-12-29 22000 PE,"520 units (8 lots), settlement Rs 1.95"
-Options held,long 520 NIFTY 2026-12-29 22000 PE @ 1.95,every leg is in the Greeks and the sensitivity
-Implied volatility (%),32.84,"of the core put, from its settlement price"
+As of,2026-12-18,
+Nifty 50 spot,25728.55,"NSE F&O file, underlying price"
+Put held,NIFTY 2026-12-29 22000 PE,"520 units (8 lots), settlement Rs 1.45"
+Options held,long 520 NIFTY 2026-12-29 22000 PE @ 1.45,every leg is in the Greeks and the sensitivity
+Implied volatility (%),33.73,"of the core put, from its settlement price"
 Days to expiry,11,core put
 Risk-free (%),6.1342,91-day T-bill
-Stocks delta (Nifty units),312,sum of value x beta / spot
-Stocks delta (Rs per 1% Nifty move),80161,
-Puts delta per unit,-0.004,"all option legs, per unit of the core put"
+Stocks delta (Nifty units),317,sum of value x beta / spot
+Stocks delta (Rs per 1% Nifty move),81484,
+Puts delta per unit,-0.0031,"all option legs, per unit of the core put"
 Puts delta (Nifty units),-2,negative: gains when the Nifty falls
-Puts delta (Rs per 1% Nifty move),-540,
-Net delta (Nifty units),310,stocks + options
-Net delta (Rs per 1% Nifty move),79622,
-Share of the stocks' delta hedged (%),0.7,rises as the Nifty falls (gamma)
-"Puts gamma (delta change per 1% Nifty move, units)",1.0,a 1% fall makes the options' delta this much more negative
-Puts vega (Rs per 1 IV point),290,a jump in fear raises the puts' value
-Puts theta (Rs per calendar day),-387,the daily cost of the insurance
-Puts rho (Rs per 1 pp rate),-18,small: rates barely matter
-Exit date for the sensitivity,2026-12-17,0 days of time decay
+Puts delta (Rs per 1% Nifty move),-418,
+Net delta (Nifty units),315,stocks + options
+Net delta (Rs per 1% Nifty move),81066,
+Share of the stocks' delta hedged (%),0.5,rises as the Nifty falls (gamma)
+"Puts gamma (delta change per 1% Nifty move, units)",0.8,a 1% fall makes the options' delta this much more negative
+Puts vega (Rs per 1 IV point),220,a jump in fear raises the puts' value
+Puts theta (Rs per calendar day),-331,the daily cost of the insurance
+Puts rho (Rs per 1 pp rate),-13,small: rates barely matter
+Exit date for the sensitivity,2026-12-18,0 days of time decay
